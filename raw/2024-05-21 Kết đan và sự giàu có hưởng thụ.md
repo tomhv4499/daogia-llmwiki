@@ -1,0 +1,11 @@
+---
+date: 2024-05-21
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid032tXauGZvj1fScTE7ZsCAgk27X41yZy4Ujh6QpfL3VtUGvRC2fnruMfKPfbQyhGqtl
+---
+
+Kết đan và sự giàu có hưởng thụ
+Qua mình xem một bạn đi du lịch ở ks 7 sao Dubai giá mấy trăm triệu một đêm liền tìm hiểu xem trải nghiệm này đến từ đâu trên hệ thần kinh bạn ấy. Kết quả là từ viên đan ứng trên đầu phần thượng đan điền. Thông qua đó tìm hiểu tiếp thì những người sung sướng kiếm tiền dễ dàng nhất đều có công thức chung như vậy. Đây có lẽ mới là nguyên nghĩa của "sướng như tiên". Đan tu luyện có thể hoá pháp bảo có thể tạo vận mệnh, thì hiển nhiên nó tạo cuộc sống mới cho người đạt được.
+Đan ngoài kiểu kết của đạo gia còn có những cách khác, theo Ad Thu thì có những loại đan bản chất là Amino Axit nó kích thích sự trẻ hoá và tăng trưởng liên tục. Đan cũng kết theo thứ bậc khác nhau, ở người mới có thường sẽ ở hạ đan điền. Những người này cuộc sống dần có những sự thay đổi khác hẳn trước, một số người tập Chân Dương đã thấy xuất hiện đan ở đây rồi. Sau khi nó lớn đủ thì sẽ di lên phần trung đan điền nơi ngực, lúc này cuộc sống lại nâng cấp lên một tầm mới. Và ở mức cao hơn hẳn là đan di lên đầu phần thượng đan điền, lúc này cuộc sống phải gọi là rất sung sướng an nhàn về tiền bạc công danh sự nghiệp. Có những món đồ page bán kết đan và di lên trên như đôi quai hậu Gucci gần đây, kết đan và di lên ngực luôn. Trong group của những người dùng dvu giàu thì Ad có nhắc đến một chiếc điện thoại rẻ thôi mà có thể sinh đan di chuyển lên đến trung đan điền. Ad từng kiếm được 100tr trong vài ngày khi có đt đó, nhưng sau mất đan, lúc đó thậm chí còn chả biết tới sự tồn tại của nó.
+Đan kết có bị mất không? Có! Bản thân mình nhiều lần bị mất thì mới có kinh nghiệm, việc viết bài này cũng để cho những ai có chữa lành viết dựa theo kinh nghiệm bản thân mà thu lại từ những người đoạt mất. Những người dùng công phu thì nó sẽ bền hơn.
+Đan kết có thể sinh thần thông không? Có! Có công phu kết đan mà người mở nhãn, người có triệu, người dễ mơ vv. Bản thân các bạn học nhãn cũng đã sinh ra một loai đan ở một khiếu rồi. Kiếm tiền và nhạy cảm với kinh doanh mới chính là loại siêu thần thông mà mọi người nên truy cầu. Còn cái bọn mà rao giảng thanh bần bản chất là không thể đạt được giống câu chuyện "con cáo và chùm nho".
+Page vẫn nhận tư vấn mua đồ

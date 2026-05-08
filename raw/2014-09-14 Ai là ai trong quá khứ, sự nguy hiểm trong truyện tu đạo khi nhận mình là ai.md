@@ -1,0 +1,10 @@
+---
+date: 2014-09-14
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid0TLBn2YagkXgHvoBScjo3nee4guoZmF7M5qCciTxQET9fvVC1njRdtJ8c4bdyNErJl
+---
+
+Ai là ai trong quá khứ, sự nguy hiểm trong truyện tu đạo khi nhận mình là ai
+Đây là câu hỏi page sẽ không nhận trả lời bất kỳ ai, dù bây giờ đủ công cụ nhất có thể. Đây cũng là câu trả lời mà dân tâm linh dù có các loại thiên nhãn thần nhãn hay nhãn lồng Hưng Yên cũng chắc chắn không thể trả lời chính xác.Thậm chí là nằm mơ bản thân mình là ai đó cũng có thể là sai hoàn toàn luôn. Muốn biết rõ điều này phải dựa trên hệ thần kinh có một chỗ ghi chép lại là ai trong quá khứ dưới dạng thông tin, từ đó mà tra xét ai. Hôm nay sẽ kể cho các bạn vài câu chuyện về mình và anh em trước tu đạo dính phải.
+Thời khi nhận công phu thì rất nhiều người nói tới mình là Hàn Tương Tử và thật sự tâm lý người tu ai nghe vậy cũng thích với một profile khủng. Đã thế lại nhận một cái đạo hiệu là Vô Biên Ngạn, tên này lại thuộc về một người khác nữa.
+Thế rồi chỉ hơn một năm do ngộ và trợ giúp một anh mà mình đục thủng được cái gọi là tam giới chui ra ngoài theo lăng vân độ hay thác thược. Rồi mãi không thấy thay đổi gì và huyền quan lúc đó đóng lại. Mãi sau này mới biết cái phần đó thực ra là chạy sang thằng “chính chủ”. Sau vụ này mình vẫn tiếp tục tu luyện bền bỉ, và chỉ 6 tháng sau lại một lần nữa tạo ra được một kiểu thân mà tụ tán ánh sáng do 84 nghìn thân nhỏ tạo thành. Lần này phải vào nam và có sự kết hợp thì lại phá dc một khiếu lại vượt ra ngoài. Nhưng rồi sau đấy cũng lâu không thấy gì biến chuyển, sau cũng hoá ra cái phần tốt lại về chính chủ. Ngoài hai lần đó thì kha khá số lần ngộ thêm không ít mà đáng nhẽ theo sách phải có biến đổi. Mãi đến sau này khi dùng cái tên Hoàng Kỳ thì còn có phần của mình xen kẽ, còn các lần khác thì đều là “lô đỉnh” tu luyện hộ người ta. Lúc họ ok cũng là lúc họ sẽ dần diệt mình.
+Tất nhiên là một số anh em của mình cũng không ngoại lệ. Tên/ đạo hiệu đều là người khác mà thôi. Nhưng nói chung tu luyện nguy hiểm, nhất là cái bọn hay nói đạo lý lại sống rất đểu!

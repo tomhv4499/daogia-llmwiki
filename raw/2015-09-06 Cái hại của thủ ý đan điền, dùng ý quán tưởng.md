@@ -1,0 +1,9 @@
+---
+date: 2015-09-06
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid02MDFdstS5xa2mnotDqP9ZhXKjKJ4KJ7FtAM7MvQviSNENuj9YaDfUqBGg9gm4d858l
+---
+
+Cái hại của thủ ý đan điền, dùng ý quán tưởng
+Khu vực hạ điền ở bụng dưới của con người tính từ rốn xuống đúng là có một số quan khiếu quan trọng. Nhưng chỗ này cũng đồng thời có cả địa ngục phong đô, việc thủ ý ở khu vực này rất dễ dẫn tới đem ý nhập các cảnh giới tương ứng. Bởi vậy mà xưa nay người tập khí công thủ ý mà sinh bệnh, sinh bi quan, phát sinh các phản ứng tiêu cực với tinh thần và thể chất rất rất nhiều. Cái tai hại hữu hình có thể thấy, tai hại vô hình có thể khiến bản thân đoaj cảnh giới thấp. Tu chân đồ cũng có nói qua về quan khiếu chỗ này ứng địa ngục, bản thân tôi có chỗ đối với quan nguyên huyệt hay đau trên cột sống, tu tập lâu ngày cũng mới biết đấy cũng là ứng của một tầng ngục.
+Việc dùng ý niệm rõ ràng theo lý luận là thuộc về tư lự chi thần, thuộc về hậu thiên. Nguyên thần tiên thiên là chủ tể thân thể, không thể dùng ý niệm mà sai khiến nó vận hành. Khoa học hiện đại cũng nói tới ý thức và tiềm thức, tiềm thức là tầng mức mà ý thức suy nghĩ của chúng ta không thể tác động. Bởi vậy các phép quán tưởng thủ ý là thuần dùng hậu thiên ý niệm, không đi sâu vào cảnh giới cao được. Chính Dương Tử trong "hoàng đạo trung mạch biện" biện luận rất rõ về sự sai trái của phương pháp này. Đan điền là do thần khí hợp mà thành, có vị trí là chỉ nơi để hành giả hiểu mà chứng nghiệm, không phải để đem hậu thiên làm bẩn nó.
+Các phép quán hay nhập toạ đều phải trải qua một giai đoạn công phu kinh mạch khai thông. Điều này diễn ra không chỉ ở công phu trung quốc mà ấn độ cũng vậy, hành giả tu tập các tư thế asana yoga trước khi đi sâu vào các công phu tĩnh toạ.Đối với đạo gia cửu khiếu mạch đốc phải thông suốt để tiến nhập cái gọi là "không minh" cảnh giới thì mới bắt đầu thực hiện tĩnh toạ là thế.

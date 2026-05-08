@@ -1,0 +1,12 @@
+---
+date: 2025-10-18
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid0zXoF6kYFqQVqpnU68wdCVWJW9MPvPVBKsdYZ3bNCiMwuCE1wTnCuzEot1De47axjl
+---
+
+Nghiệp hay nhân quả không phụ thuộc nhiều vào hành vi hay tâm của ta như nhiều người tưởng. Kiếp này của ta là tổ hợp nhân quả của nhiều kiếp trước, việc gặp ai và phải trải một quãng thờ gian cũng đều chẳng do bản thân tự quyết được.
+Ví dụ như anh em Khai Nguyên từng giúp Lưu Bang, sau lại dính duyên Chu Nguyên Chương vẫn là Lưu Bang chuyển thế. Trải qua nhiều kiếp va thì đến kiếp này vẫn phải trải qua một quãng thời gian đi cùng nhau, do phúc đức cùng tu luyện nhiều kiếp mà tách ra được thì vẫn là sự tổ hợp nhiều kiếp trước. Cụ thể hơn lấy Hàn Tín ví dụ, sau kiếp đấy đã nhiều lần xuống và đắc cao như Trương Tử Dương để phúc lớn rồi đến kiếp CNC lại giúp người ta làm vua, lại bị gọi vào cung như kiếp Hàn Tín nhưng lúc đấy công lực cực cao mà ung dung thoát đi được. Tức là sự việc vẫn lặp đi lặp lại gần y như cũ mà có khác tí, kiếp đấy tên là Lương Tư Cầm. Tương tự nếu Trương Lương nhà hán đến cuối nguyên đầu minh có tách thành hai người thì thì cả hai cũng sẽ không tránh khỏi đều trợ giúp CNC ít nhiều. Tương tự đứa con /cháu yêu quí của CNC là Chu Doãn Văn lần này tái sinh làm con cháu trong nhà thì cũng sẽ bị cái khí của đám Chu Lệ, Đạo Diễn ảnh hưởng. Những người như Lương Tư Cầm sẽ khó ảnh hưởng gia đình CNC mạnh, bởi nhân quả đó họ không nắm. Nhân quả nó không theo ý của bản thân, nó vận hành hài hòa theo tự nhiên.
+Có rất nhiều người bên ngoài là bạn bè bên ngoài thân thiết nhưng bên trong cái thần khí vận hành theo nhân quả vẫn hại nhau là chuyện rất thường tình. Nếu theo một số môn thuật số thì họ gọi đấy là xung khắc ngũ hành giữa hai người. Còn nói theo nhân quả là bởi các kiếp trước có xung khắc mà tạo nên kết quả, cái đấy không thể nào tránh khỏi. Ví dụ Dương Quá và Quách Tĩnh là một người tách ra thì có kiếp nhập vào sẽ có giai đoạn hai phần này có xung khắc nội tại, nó hoàn toàn theo nhân quả cũ vận hành.
+
+## Hình ảnh
+
+https://scontent.fsgn2-4.fna.fbcdn.net/v/t1.6435-9/107877052_931150607312286_6148607848637444108_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeGlDB5AmNBD2NNWndGTm5sbHx_VpvxesvMfH9Wm_F6y88-fhchFfafYgNAose94HVHOHnCYN0QtC0OuKnyQhdJK&_nc_ohc=_par9TM8E-oQ7kNvwF5Rx21&_nc_oc=AdrFVvSjBD1KBnw3eEVbH3jpMut8cxWGJc2qyQHyAcOtr3_HzOe_3fgPvENx_gVHOZY&_nc_zt=23&_nc_ht=scontent.fsgn2-4.fna&_nc_gid=vbs-qochcFsRmAOsU71tPg&_nc_ss=7f2a8&oh=00_Af0Pc9iMmYDP1R610g0-1v0gfR2lQmrF6KjHRdBfa6-8YA&oe=6A157171

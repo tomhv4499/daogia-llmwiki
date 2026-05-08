@@ -1,0 +1,9 @@
+---
+date: 2014-03-07
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid0Y3ec1G5TEPEoDJmLwBUBwMJjs4ZBPuWE6ytXDh33Ubn9RD9mU271fV615sS1c7x5l
+---
+
+Độ tuần nay đóng cửa phát triển bản thân thì mình cũng có một số thay đổi suy nghĩ so với trước đây. Hôm qua nói chuyện với một anh chơi thân tu mật tông nhiều năm mới thấy công phu của họ có hiệu quả. Nội hỏa bên anh ấy khá mạnh, đem so sánh với trước đây hơn 10 năm lúc mới quen anh thì có một tiến bộ dài. Từ đấy nhìn sang các pháp vương tây tạng họ đều có những thành quả trong việc tu tập với nội hỏa đấy. Cũng có những người không tu luyện gì mà nội hỏa đó rất mạnh, nhưng họ có những cách thức riêng biệt để phát triển nó hay kế thừa tích lũy từ dòng họ hoặc tiền kiếp. Trong đạo gia không thấy có công phu tăng được cái này, cái duy nhất gia tăng được nội hỏa là do mình tự tạo ra chứ không nhận được từ bất cứ phái nào hay ai cả. Mình có chỉ cho vài người, tính hiệu quả của nó có lẽ tự những người tập nhật xét, nhưng chắc chắn bên trung quốc không có công phu nào về nội hỏa hơn được nó. Tuy sau này biết nó chỉ là 2~3 phần đưa ra nhưng như thế chắc cũng
+Nói thế không phải đạo gia thua kém họ. Tích lũy trong huyệt đản trung và một khiếu liên quan tim của chưởng môn hoa sơn đời 21 Huyền Nguyên Tử rất mạnh. Nếu nội hỏa cho người ta sự hòa đồng và nhãn nhã trong cộng đồng thì các đạo sĩ tu cao lại cho thấy họ có được sự độc lập thanh cao. Trong cuộc sống bình thường mình từng biết người đang sống chẳng tu gì, đọc sách nhiều mà nội hỏa lẫn đản trung đều mạnh ngang mấy pháp vương chưởng môn hoa sơn.
+Tuy nhiên tu luyện chuyên nghiệp vẫn tách bản thân ra khỏi lưu thông khá mạnh. Bản thân mình cũng phát triển các khái niệm đó, rồi sẽ hơn tất cả họ nhưng lại không vận hành theo nhâm đốc hay luân xa, đơn giản là phát triển hệ thần kinh hệ tuần hoàn.
+Tiếp xúc người nội hoả mạnh có thể thấy mỏi mệnh môn, với người đản trung mạnh có thể thấy chút tức ngực như áp lực.

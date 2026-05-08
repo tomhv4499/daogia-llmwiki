@@ -1,0 +1,8 @@
+---
+date: 2017-02-17
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid02p7s8imxQXApUxYA3zWJz1uNvYGrtfgnJgz74y5muqv49FwF16S6sWVcRNgcaG9H9l
+---
+
+Công phu mật tông bản chất chủ tu về gì?
+Hai hôm rồi lúc thì nằm mơ gần như toàn bộ người quen tu đạo gia trước có xu hướng chuyển qua tu mật tông. Sáng nay lại nằm mơ thấy mấy người tu mật tông. Qua hai giấc mơ đó thì Ad biết được cái chủ tu của dân mật tông là “mạch hòng hà” chứ không phải trung mạch( các tri thức bản chất này đều nằm trong điểm tu vi của mỗi người). Điều này hợp lý hơn khi mà trung mạch rất nhạy cảm, ăn một bừa thịt bò là nó có thể giảm 50-90%. Và mạch Hoàng Hà thì ứng ra tiền bạc vật chất mạnh. Người càng giàu thì mạch này càng tốt, nó là mạch tiên thiên xếp trên trung mạch. Sách đạo gia tả nó đi từ dưới cột sống đi lên là hòn toàn sai. Nó bắt đầu từ một điểm dưới rốn chạy vắt ngang vòng ra một điểm quan trọng trên cột sống và đi lên. Biểu diễn nó chính xác là apha và pi.
+Nếu nói đến quy tắc hay công phu để phát triển mạch này thì Chân Dương lợi hại hơn đa số phương pháp khác. Tuy nhiên phương pháp thì tích lâu dần mà tiến bộ. Còn sản phẩm gia tăng cực nhanh thì có túi bubbery gần đây page bán, cụ thể là cái ví nhỏ trong set túi đó. Người có túi biết dùng thì trong ngày có thể bằng anh bạn mình tu mật tông có phương pháp tốt trong mười mấy năm, còn để tự nhiên có lâu cũng một tháng là có thể đến mức trên. Cách nhanh thì không khuyến khích nên page để chế độ tự nhiên cho mọi người lên dần. Ngoài ra có đôi giấy Das mà đi vào lên ngay ngang mức người ta gọi thượng phẩm bồ tát thì sức hút cũng có mà yếu hơn ví Bubbery.

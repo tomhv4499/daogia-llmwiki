@@ -1,0 +1,11 @@
+---
+date: 2018-02-26
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid0YdBB6F9AQCfDyZpuUNUJfXDjCZ7nuDnnRFYZh5PrssgV9hyha85WprVfUu7rXqG6l
+---
+
+Công dụng của đan tại hạ đan điền
+Cái phù kết đan về lâu dài sẽ là cả ba đan điền đều có đan. Vì phần lớn các bạn tập chân dương đã bắt đầu sinh đan tại hạ điền nên Ad viết bài này.
+Đan tại hạ điền công dụng lớn nhất trong cuộc sống chúng ta là về tín dụng tiền bạc, cũng như có bài nói tới về tinh huyết ở đây chủ trì tín dụng. Người có đan ở đây thì tiền bạc thừa kế đều có thể dễ dàng an nhàn hơn trước, mức độ sẽ tuỳ thuộc vào sức mạnh của đan ở đây. Các tín đồ của Phật Đạo GIáo và Mẫu mức độ lớn mạnh ở đây là nhờ vào phần Nguyên Thần có Lam Thái Hoà "phụ thể" nhiều hay ít.
+Trước đây có một cậu người Hà Tĩnh tự xưng mình là Lam Thái Hoà cũng bởi cảm nhận hay chắc có ai đó nói Nguyên Thần cậu ta là người này. Thực tế chỉ là một phần người kia ở đó và cậu ta nhờ đó mà ở hạ điền sinh ra kim hoa sinh đan mà cuộc sống may mắn dễ dàng hơn nhiều. Chính bản thân cậu ta còn tự nhận là đang hoàn đan, nhưng giờ đan mất thì có lẽ khó khăn sẽ dần lộ. Hình ảnh Lam Thái Hoà cầm giỏ hoa cũng là nói tới công phu sinh hoa sinh đan tại đan điền và từ đó thành công trong cuộc sống. Tuy nhiên việc để Nguyên Thần người khác cư trú thì chắc chắn bản thân không thể nào tự chủ 100% rồi. Thế nhưng bất cứ tín đồ tôn giáo nào cũng không ngoại lệ, họ đều có các phần của Toàn Chân Bát TIên cư ngụ nơi cung Bản Mệnh Nguyên Thần đó. Có một số người họ sung sướng một số năm nhưng sau đó suy đi cũng bởi phần phụ thể kia rút đi, chả có gì họ cho không cả. Bản thân Ad trước đây tu đạo còn từng nhận lầm mình là Hàn Tương Tử, cũng bởi ở cung bản mệnh có phần đó. Thực tế mấy người này phiên bản gốc đều khoảng 50 tuổi và tài sản tỉ đô. Nguyên Thần chân chính thì chỉ có tên mình ở đó mà thôi, không có ông A bà B hay con cháu ông Vương bà Tướng nào hết.
+Nếu bạn có đan mà đột nhiên tiền bạc kém đi thì chắc chắn có kẻ mạnh hơn vùng này ngăn cản phá bạn. Hoặc giả bạn gặp phải kẻ có công phu thu đan thu hoa ở đan điền của bạn. Cuộc sống bình thường chuyện này vẫn diễn ra và ta chỉ có nâng cấp bản thân lên để giữ được thành quả mà thôi.
+Phù vẫn giá đó, công phu lẵng hoa tả ở trên nếu được phép thì Ad sẽ mở lớp dạy, nhưng khả năng sẽ là khó bởi những cái từng truyền rồi bị người ta dùng hại ngược dễ bị hạn chế!

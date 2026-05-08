@@ -1,0 +1,16 @@
+---
+date: 2017-08-23
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid0LxqapMhzr2XLtsqNxxsvgaxKQfjDtoswvm1n9XU4x89ryhRdWPcJnf9caSNM3SYKl
+---
+
+Tiktok thì mn nên đọc cmt từ dưới lên theo trong ảnh để hiểu rõ câu chuyện. E post lên ko phải để lấy tình thg của mn. Mà e muốn post lên đây để mn biết e đã từng trải qua những điều gì và e cũng muốn đồng hành với tất cả mn để chúng ta ngày một tốt lên.
+Chúng ta đều có quyền tự do và hạnh phúc.
+Còn chúng ta những người ngoài kia khi ko thực sự trải qua thì đừng buông lời phán xét. Ai cũng sai nhưng hãy nhỡ rằng tổn thg và nỗi đau là có thật.
+
+## Hình ảnh
+
+https://scontent.fsgn2-5.fna.fbcdn.net/v/t39.30808-6/473787425_2007117629715573_1884425239843376913_n.jpg?stp=dst-jpg_s590x590_tt6&_nc_cat=104&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeF_pmIIS2Jqc51A-hyhJPKSf9cuXxpjRqt_1y5fGmNGq0f6p179yLrEqrTm16XZImZWlSaka43xWrGAUV4tIhfc&_nc_ohc=YRXIntMu1_EQ7kNvwFTmZyj&_nc_oc=AdoAhPzIu8NIeLGsdARc60mMIsPrp-IPUepZmL1p-68278yyqx8ah0I6FOUH2vqRBeI&_nc_zt=23&_nc_ht=scontent.fsgn2-5.fna&_nc_gid=Mm_G9FUcdYRS8VDX6LXoUg&_nc_ss=7f2a8&oh=00_Af2uezHmj5_3Fs3ITE1ZKQeqtLMCoXcszNeL5u8STvVUbw&oe=69F3BEF7
+https://scontent.fsgn2-7.fna.fbcdn.net/v/t39.30808-6/473999729_2007117363048933_8808484659681386624_n.jpg?stp=dst-jpg_s590x590_tt6&_nc_cat=108&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeHrm-hNNNhds8Eb2GrW1C46eW6krCKyq055bqSsIrKrTvw64Wm86dWDFGKfzyS-mci3q-uFK2pTPkHOAS3_ijw-&_nc_ohc=GCSYvKt6ZrQQ7kNvwFhhNRx&_nc_oc=AdpUjBvvkXVu-3BV2oQaejm-8bF0Hf_kZIiUgjHm81SVejC-eWC-DlFIUa0hpXtiJYI&_nc_zt=23&_nc_ht=scontent.fsgn2-7.fna&_nc_gid=Mm_G9FUcdYRS8VDX6LXoUg&_nc_ss=7f2a8&oh=00_Af1ErjguRmuUxq_HVWEvy5EsAj7zOZB20SOGEl-v8F2SkQ&oe=69F3B8F9
+https://scontent.fsgn2-10.fna.fbcdn.net/v/t39.30808-6/473825117_2007117366382266_5536208403713269566_n.jpg?stp=dst-jpg_s590x590_tt6&_nc_cat=109&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeFXVIBW_Yv5EiUSadPY5PVOAEkJEvR33v4ASQkS9Hfe_q2vR0p3kgZ0NsaPfbtWVEYG06FN9WdrfRbqLBW_nGQI&_nc_ohc=wOA2XapsqpsQ7kNvwHNsBIU&_nc_oc=Adq8Goz1JGQ4_BnhLQJQ4VCk63OEbqiElywSvBrXgID4evt1vTEHpqqnFP_6wQu-BjQ&_nc_zt=23&_nc_ht=scontent.fsgn2-10.fna&_nc_gid=Mm_G9FUcdYRS8VDX6LXoUg&_nc_ss=7f2a8&oh=00_Af0DL3EpliI6fqjJInsOtSURBovW0rbT1qL0_iM1eLk9Og&oe=69F3B7D5
+https://scontent.fsgn2-5.fna.fbcdn.net/v/t39.30808-6/473978524_2007117219715614_1074508018807028968_n.jpg?stp=dst-jpg_s590x590_tt6&_nc_cat=104&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeFHQGJPl46vXdPYYo-9um086sQzdJnQFVnqxDN0mdAVWSH7qJSADuGnkfT2XhwH17GWWyKezO0QnhEAheDYfXiE&_nc_ohc=Pki8rr3nqF4Q7kNvwF-v50I&_nc_oc=AdorccBTPmxbTP4Rg0L8Nt8LLMnQwMm1Q9ZqUBT-ADXDBPF3gpX6mLGYCLwhEw5LUQ8&_nc_zt=23&_nc_ht=scontent.fsgn2-5.fna&_nc_gid=Mm_G9FUcdYRS8VDX6LXoUg&_nc_ss=7f2a8&oh=00_Af3Zh2ZScJ0z-ADyWqXq9gSh3BaTaPXrOqndVqNKAhGj0Q&oe=69F39EEA
+https://scontent.fsgn2-3.fna.fbcdn.net/v/t39.30808-6/474011690_2007117373048932_8424051693329493761_n.jpg?stp=dst-jpg_s590x590_tt6&_nc_cat=107&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeEMeHK9RCj8BQqXytJcs7Kho-DYc4KBEUSj4NhzgoERROh-hQxhLXIf2MpQppXvjxT92p3KiBkdBwotvNywslgA&_nc_ohc=hXR5YSIp5gAQ7kNvwFQkdNL&_nc_oc=AdqfRioVvqvGgYgAxilmnF8BF4BCHbrLtZuwVt-3fGKxaKF3bMxgbKgkKL4HBk_Q_m0&_nc_zt=23&_nc_ht=scontent.fsgn2-3.fna&_nc_gid=Mm_G9FUcdYRS8VDX6LXoUg&_nc_ss=7f2a8&oh=00_Af1fhGMovAkP7rltdYsT5zmbPF258oFUb3316o9AQoXVLw&oe=69F3CCC0

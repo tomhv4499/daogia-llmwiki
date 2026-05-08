@@ -1,0 +1,10 @@
+---
+date: 2021-11-12
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid01E6eFzaMg5yZtTWLguNy5fZuZ1Z3t4E6TFG5XrbfKu3FbYVvZHWncsL5yGU8eoGcl
+---
+
+Nói rõ về các vấn đềvong nhập, cơ hành
+Người bị vong nhập, cuộc sống khổ sở mà hay nói là "cơ hành" vốn bởi hồn phách khuyết thiếu. Người hồn phách khuyết thiếu thì dễ bị ảnh hưởng bởi âm khí, bởi các vong ma. Những người này còn gọi là "căn âm". Từ đó dẫn tới cuộc sống bị ảnh hưởng, xáo trộn. Những người này khi đi gặp phải các thầy đạo mẫu thần quyền thường hay nói là có "căn", cần mở phủ hầu đồng vv. Cuối cùng tiền mất nhiều, phúc đức thì bị tổn dần theo năm tháng, tuổi thọ giảm.
+Thời xưa bản thân tôi đi gặp thầy đạo mẫu cũng rồi theo lời họ là phải làm lễ. Có một bạn chơi với nhà tôi cách đây không lâu đi xe ôm còn được nói cho là "có căn, bạn xe ôm còn cho bùa, dự đoán tương lai và nói sẽ còn gặp lại. Bạn này sau được nói mà bỏ bùa đó đi, đọc chú trừ tà thì đêm mơ trừ đi tà độc. Nếu còn giữ bùa thì sẽ như bạn xe ôm dự đoán, sẽ tìm lại người ta rồi lại mở phủ như bao người. Tôi cũng chứng kiến bao cảnh cứ chút ít là bị phán phải mở phủ, nhiều gia đình tốn không biết bao tiền mà vấn đề ngày càng trầm trọng, muốn yên căn yên mệnh mà khổ sở chỉ tăng không  giảm
+Các "thánh" bên đạo mẫu bản chất là linh quỷ, được nuôi dưỡng bởi tâm thức hương khói của nhân sinh. Cũng giống như năm xưa lúc ban đầu Na Tra được lập miếu, nhờ hương khói lâu ngày mà có thể thành quỉ tiên. Mãi sau này nhờ có thân thể mới tích công lập hạnh mới thành thiên tiên. Có thể tìm đọc câu chuyện này trong truyện phong thần. Quỉ tiên nhân tiên địa tiên thần tiên thủy tiên rồi mới thiên tiên, khoảng cách còn rất xa với thiên đạo.
+Không hiểu tôn giáo mà các "thánh" hành hạ tín đồ, rồi sau phải hầu thánh? Thích Ca nói chúng sinh bình đẳng, Trang Tử nói tềvật. Nếu coi lên đồng là một nét văn hóa thì được, giống như tuồng chèo. Còn để lớn mạnh tràn lan bắt lính vô tội vạ thì âm khí ngày càng mạnh, vận nước chỉ có suy. Nhưng âu cũng là ứng số mà đạo mẫu lớn mạnh.

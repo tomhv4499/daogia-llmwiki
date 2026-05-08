@@ -1,0 +1,21 @@
+---
+date: 2015-06-29
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid02vthE71Nqhoz5ypxfmQmAK9b21yXebNav9PBtxpJMw2KaCZtFpLKxMjM2YkGZkBzhl
+---
+
+Tàng hồn ký phách, hoạt tử nhân mộ
+Đem hồn phách người sống tàng vào long huyệt mà hấp thu thiên địa linh khí kéo dài thọ, cải vận trợ mệnh. Xưa trương lương nhận thuật từ hoàng thạch công sư phụ, sau gặp hình thế tốt tàng hồn ký phách mà trợ tu đạo đắc cao hơn. Vương trùng dương xây hoạt tử nhân mộ/mộ người sống cũng cùng mục đích như thế.
+Thông thường tiên thiên bản mệnh được qui định bởi lúc thụ thai. Khí cha mẹ và khí trời đất ứng với nhau mà con cái đẹp đẽ, số phận sung sướng hay xấu hoặc nghèo. Đối với tiên thiên mệnh thì người ta xưa nay gần như không thể thay đổi nó. Người ta thường dùng các thuật để tác động vào hậu thiên, làm hài hòa số mệnh hơn. Nhưng có một số kỳ thuật có thể cải được. Đó là các kỳ thuật mà người ta có thể tiếp thu được gốc gác của sinh mệnh: thiên địa nhật nguyệt tinh tú linh khí.
+Kỳ thuật này có thể dùng cho cả người không biết chính xác ngày sinh tháng đẻ. Thông qua pháp mà câu thông vũ trụ linh khí, bổ túc bản mệnh, từ đó đem đến những hiệu quả tuyệt vời mà người đời hiếm có  Tác dụng của thuật này có thể đưa ra dưới đây:
+- Cải tạo vận mệnh: Người sử dụng thuật này có thể thấy mọi việc thuận lợi hơn rất nhiều. Việc mà xưa nay thấy khó thì nay dễ dàng hơn, mọi thứ thuận lợi hẳn, vận mệnh cho dù từ là kẻ vất vưởng rồi cũng sẽ gặp điều đại may mắn thay đổi cuộc đời nội trong 1-2 năm.
+- Cải tạo tài vận: Thuật này một lần có thể khiến tài vận vượng, giống như có quan hệ tốt với thần tài vậy. Tàng đúng hồn vào đại huyệt có thể 7 kiếp liên tiếp phú quý.
+- Chữa bệnh cầu thọ: Đối với bệnh nhân cho dù là ung thư một khi được thi thuật thì chữa bệnh hiệu quả hơn, bệnh tật dần dần biến chuyển, thọ mệnh có thể kéo dài 12 năm. Tôi là người đã giúp một cô bé tây y bó tay sau 4 tháng bác sĩ ngạc nhiên như có phép màu. Đối với người thường sinh cơ cũng có nghĩa đem lại cơ thể khỏe mạnh, tinh thần phấn chấn.
+- Đem lại sự hòa hảo hơn trong gia đình: Toàn gia đình mà làm chung một huyệt thì trên dưới thuận hòa. Vợ chồng làm chung một huyệt giống như là đã gắn số phận với nhau, sống đến già mà lại êm đẹp hạnh phúc. - Trợ quan vận: Trợ quan vận hanh thông, đề bạt thăng chức, quan trường thuận lợi - Trợ học hành: Trợ học hành tiến tới, khai mở trí tuệ.
+- Cầu tử tôn: Giúp có con nối dõi, khai phúc gia tộc.
+- Trợ tu hành: Đối với tu hành giả muốn đắc cao hơn thì thuật này cũng trợ giúp vô cùng. Thế nhân tu hành căn cơ giới hạn, một khi thi thuật thì bản mệnh sang tân, tu hành sẽ có tiến triển so với dự định. Nhiều kẻ cho rằng tu hành có thể cải mệnh, nhưng thử xem lại bát tự xem có đổi chăng? Trên đời có kim đan đạo gia là có thể đắc đạo cải mệnh, kì dư toàn là nói bừa. Tàng hồn vào đại huyệt đặc biệt có thể sau 7 kiếp mà thành thần tiên.
+- Hóa giải tai sát: Hóa giải tai sát họa hại, bình an vượt qua hạn chướng.  Các loại huyệt chuyên dụng như tài huyệt, hoàng đế huyệt (ko thể cầu chỉ có thể ngộ), linh thông huyệt (táng xuống thì người được thi hành có thể đắc ngũ nhãn lục thông, tu hành thuận lợi vô cùng, vô cùng khó kiếm, có thì chả ai đưa ra cho người khác), thọ huyệt ( cầu thọ duyên mệnh) ....vv Đối với sinh cơ hướng với đối tượng nào đó thì các việc khác cũng vẫn thuận lợi hơn.
+Thuật này về cơ bản giống như đem chôn tổ tiên vào long huyệt. Nhưng lợi là tác dụng trực tiếp đương sự. Từ đó con cái đương sự cũng sẽ được hưởng phúc, nghĩa là cha làm thì con cũng lợi. Nhưng không có tác động ngược nhiều, tức là con làm cha lợi, lẽ dĩ nhiên là có nhưng ko nhiều.
+Khi an xuống long huyệt, kì hạn để hồn phách câu thông với mạch bất đồng. Chậm nhất thì 100-120 ngày thì nối, nhanh thì sau 1 giờ, dần hành mão đắc, bất định với đối tượng. Từ đó linh khí dần dần tiến nhập tu bổ bản mệnh thân thể thông qua ngón tay ngón chân và đỉnh đầu vv. Bất kì thuật nào cũng cần tích lũy đủ, giống như rót nước đủ để uống. Trong thời gian tích lũy vận số thuận lợi dần lên, cơ thể khỏe mạnh dần. Nội trong 3 tháng đến 2 năm sẽ có sự chuyển biến “lớn lao”
+Ở việt nam gần đây cũng xuất hiện dịch vụ sinh cơ. Xem xét mà nói thì không chân chính an được hồn phách vào huyệt, không có được chân huyệt, tiếp khí cũng vô cùng hạn chế.
+Chi phí dịch vụ: 140tr trở lên
+Mọi người xin thoải mái đặt câu hỏi

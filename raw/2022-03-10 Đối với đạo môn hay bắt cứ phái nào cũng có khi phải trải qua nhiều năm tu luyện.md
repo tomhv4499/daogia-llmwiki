@@ -1,0 +1,13 @@
+---
+date: 2022-03-10
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid02yY2Q8KPKJDvR642B6gEnCbWYo6XjD5Ft4KGmXwqkNNb5rxSFF1z5guGdCZSKKGh8l
+---
+
+Đối với đạo môn hay bắt cứ phái nào cũng có khi phải trải qua nhiều năm tu luyện sư phụ mới đưa đủ bộ công phu. Có thể là do thiên cơ, do số mệnh, do ngộ tính, và nhiều thứ khác nữa, và cũng có thể để thử thách đạo tâm chính học trò của mình.
+Hiệu quả của công phu chân truyền luôn là nội khí tích trữ, nước bọt ra ở miệng, tinh thần cải thiện rõ ràng. Bản thân tôi cũng vậy, trải qua nhiều năm kiên trì, dựa vào ngộ tính của mình đọc sách, nguyên thần trở về với đạo được rồi, hiểu được cái thiên cơ, hiểu được tại sao giữa các tôn giáo giờ lại va chạm nhau, thấu rõ được nhiều thứ thì sư phụ mới bắt đầu dạy đầy đủ công phu. Đến được giai đoạn này có nhiều điều khá sock khá bất ngờ về nhiều chuyện, mới hiểu cái cảm giác mong muốn có được sự an nhàn mà tu luyện, mới hiểu chân chính công phu khó cầu khó đạt, tôn giáo thế gian tốt xấu thế nào vv.
+Một trong những cái khó của người tu đạo là bị đoạt tinh khí, giống như yêu quái luôn rình rập ăn thịt đường tăng vậy. Có một số anh em đước truyền bắc minh thần công, tuy hút thiên địa nguyên khí mạnh, nhưng lúc gặp phải kẻ hút tinh khí mình thì hút lại chẳng bằng. Rồi có người ngộ chu cáp thần thông, hút lại mạnh hơn nhưng rồi vô tình hút cả người nhà và xung quanh. Lúc này chọn bỏ vì xung quanh hay chọn tập tiếp thu lại cũng đã là cả một thử thách lớn, để rồi trong anh em mới có người được truyền đủ bắc minh thần công để giúp tất cả thu hồi khi cần.
+Nạn tai luôn luôn rình rập hàng ngày hàng giờ. Trong lúc đi lấy kinh thì đường xa yêu quái nhiều, khó tránh khỏi người ta có lúc nhụt chí, tinh khí hao tổn về phía kẻ khác mà cảm thấy chán nản muốn bỏ tu. Chính bởi vậy chán nản bỏ tu, rẽ ngang giữa đường, nhập ma bỏ đạo vẫn thường xuất hiện xưa nay trên con đường đi tìm chân lý. Bởi vậy mới nói tu đạo như lông trâu, thành đạo như sừng thỏ. Có lẽ như tôi xem truyền hình và ngoài đời thấy vài nghìn con trâu có dư mấy chục năm nay, số lượng lông trâu tính ra chắc vô vàn. Nhưng sừng thỏ thì thú thực chưa từng thấy, chỉ có thấy ở trong kinh văn tả lại mà thôi.
+
+## Hình ảnh
+
+https://scontent.fsgn2-7.fna.fbcdn.net/v/t1.6435-9/78567908_767771263650222_3331210586494074880_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeHF8i9ZZZwVS4MyP6aFcOTPGtRRtiFQEeIa1FG2IVAR4r5KB0QZTs6L0pkUeRlKX1l2bZXN-bl7EKMHQG98PML-&_nc_ohc=NHt3EbKaCr4Q7kNvwH-FU_A&_nc_oc=AdqhZsuCsOfaZKGrs4p5VbQfJXSEA4kMqFw2mPjdFTv_Sn9oMjBep-mEQChjilbonJg&_nc_zt=23&_nc_ht=scontent.fsgn2-7.fna&_nc_gid=GoLAA2lORO0v7wN_TqTFVg&_nc_ss=7f2a8&oh=00_Af2qLFctcmBf14EUur-R9WhIkCXJao4ngIU2ulmvaCPW2w&oe=6A152EDF

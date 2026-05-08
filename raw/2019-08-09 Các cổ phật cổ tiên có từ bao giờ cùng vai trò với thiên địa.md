@@ -1,0 +1,9 @@
+---
+date: 2019-08-09
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid0vGsg1kivdbBVX8KS2w8Q97JkJdggFr6FeXhThsFCBxKQm8KGHgNCdFt5ZG2C6vE3l
+---
+
+Các cổ phật cổ tiên có từ bao giờ cùng vai trò với thiên địa
+Vào khoảng 500 nghìn lần sinh diệt thiên địa trước đây là lúc bắt đầu xuất hiện các cổ tiên cổ phật sớm nhất. Đó là thời mà tam thanh, 12 kim tiên trong truyện phong thần, tiếp dẫn phật tổ và mấy ông cụ nữa bắt đầu thành đạo trong các lần sinh diệt đầu tiên này. Người đầu tiên thành và nắm quyền tạo hóa là Lão Quân, ông là đạo tổ, hay đại đạo chi tổ, là Đạo. Áp Lãng Chân Nhân cũng thành đạo rất sớm vào thờ kỳ này.
+Thiên địa ban đầu chưa thành hình thái nhue bây giờ, cả ngày một màu nhờ nhờ không sáng chẳng tối, chưa có sao trời, chưa có con người. Các thánh nhân dần dần tạo lập Xét theo vai trò mà nói thì tam thanh đạo tổ ứng đạo hay vô thượng huyền nguyên thủy, thiên chân hoàng nhân quảng thành tử ứng nhất, ngọc hoàng ứng thiên đạo, xích tinh tử tạo ra sao trời vv từ đó tạo lập thiên địa, sinh ra các quy tắc. Trong những lần đầu tiên khi các quy tắc được định hình cũng có nạn tai xảy ra như cộng công húc đổ bất chu sơn, phục hy và nữ oa xuất hiện sữa chữa lại thiên địa. Sau này nữ oa và phục hy là hai trong bát quái thần bây giờ, đứng giữa là thái nhất thần quân. Họ là những người vận hành bát quái cân bằng thiên địa, đại diện cho bát bộ. Trong truyện thương hải sau này tác giả phượng ca người đạo gia gốc đã tiết lộ về tây thành với chủ thành và bát bộ.
+Đạo không phải là tôn giáo hay thần quyền, không có biên giới quốc gia lãnh thổ. Đạo hài hòa tự nhiên, lấy thừa bù thiếu. Đạo là công thành thì thân thoái ẩn, là đặt mình đằng sau lo cho thiên hạ rồi mới thành đạo. Ngọc hoàng thượng đế cũng đang vì chúng sinh, phân thân độ hóa khắp nơi, gìn giữ sự cân bằng tự nhiên.

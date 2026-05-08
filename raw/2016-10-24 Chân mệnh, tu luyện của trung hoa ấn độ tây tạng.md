@@ -1,0 +1,14 @@
+---
+date: 2016-10-24
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid0YPCQ6JY1a2DxTwa3tZxzqf5BSry3w5DTEBhzie3aJn45HcTHuyB9FyFYKiZDziojl
+---
+
+Chân mệnh, tu luyện của trung hoa ấn độ tây tạng
+Đồ hình dưới là của riêng bên mình với hệ thống đàng hoàng về vận hành dna trong đó có một đường tiên thiên chân mệnh. Đường chân mệnh này trong cơ thể nằm chính giữa trùng với cái gọi là trung mạch của ấn độ và tây tạng, con đường hoả xà đi lên. Những người có đường chân mệnh này một phần và toàn phần là rất hiếm có trong xã hội, và đều rất thành công. Trong quá trình thử tìm kiếm Milarepa của tây tạng mình thấy chốt lại ở một tiến sĩ về công nghệ pin ở trung quốc có khối tài sản hơn 50 tỉ đô, bản thân người này mang theo công phu từ các kiếp trước. Công nghệ pin và năng lượng chính là ngành trọng điểm trong thời gian tới. Những người như Elon Musk Bill Gate hay các nguyên thủ việt nam đều có đường này đầy đủ và mạnh, tổng thống mỹ và tổng bí thư trung quốc có lẽ là hai người mạnh nhất.
+Xét về tính chất vận hành thì của ấn độ và tây tạng hiện nay vẫn còn giống với chân mệnh, còn đạo gia trung quốc thì không còn như trước nữa. Trong khái niệm của ấn độ tây tạng thì con đường xoắn ốc vẫn còn, nhưng ở đạo gia trung quốc khái niệm hoàng đạo chính giữa lại không phải vậy, họ dường như không còn công phu này ở trong khối những người tu đạo. Trong quá khứ hai người từng dạy lập nên nam bắc tông đan đạo cũng có cái này, nhưng họ đều ôm công phu đi mà không truyền lại ai. Tất nhiên Trương Tử Dương và Vương Trùng Dương chỉ là hai người đứng tên, chứ thật sự có phải là hai người gốc sáng lập tông hay không thì chỉ có những người trong cuộc mới biết.
+Trong những năm trước nhóm tu luyện của mình cũng có những người trong thân có công phu này. Kết quả là họ đều có những thành công nhất định trong cuộc sống. Nhưng đường này cũng không ổn định, lúc lên lúc xuống tùy mỗi người khác nhau. Nhưng chỉ có một người duy nhất nhìn thấy được bản chất đường này lúc anh em tu luyện, ngay cả ở trung quốc sợ cũng khó có ai hiểu rõ. Nhất là tại trung quốc giờ các đan gia đan sĩ vẫn coi mạch âm kiểu nằm ở hội âm??? Dù sao thì giờ mình và mấy anh em cũng không trong tu luyện, chẳng qua là bên trong nó tự vận hành mà nhiều năm cắm đầu tu luyện trước không được một phần như bây giờ!
+Hình đã cắt bớt nhưng vẫn có chân duyên chân mệnh chân tính, chân mệnh tiên thiên chân tính hậu thiên.
+
+## Hình ảnh
+
+https://scontent.fsgn2-10.fna.fbcdn.net/v/t39.30808-6/471824506_1993422244418445_5585210439745132025_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=109&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeGNYnkhFCFKDrndfz44LhkVTDPa1mmPpupMM9rWaY-m6rHLMFgh8EQkm5h_8w8LrM_rJDdzjCarcAJd0WZR7JXe&_nc_ohc=CuLzGTtVJNIQ7kNvwETorjg&_nc_oc=AdrtvWJ3tZyQ2Y4K2Cz_uWhw5dH6Hb2HSAHqaDJJvOErVELoKWW3IFAbyjSI-7_jMbQ&_nc_zt=23&_nc_ht=scontent.fsgn2-10.fna&_nc_gid=OUAk7CHKthzB34AaWCDGfA&_nc_ss=7f2a8&oh=00_Af1U1rt_9Lg9ESyd8wurqNCYxxQD-k_bXpjeWhUDWLPekg&oe=69F3D4AC

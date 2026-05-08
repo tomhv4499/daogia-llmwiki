@@ -1,0 +1,10 @@
+---
+date: 2024-10-03
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid02RyE8E2eZwwec4EQX6CSiTyfSnHWQvL6VWyVPE6PDc2GhKfAcVbNVQWeEx6t5EjpXl
+---
+
+Đánh nhau trong truyện tiên hiệp
+Có một số bạn từng hỏi Khai Nguyên về mấy truyện tiên hiệp và đánh nhau trong đó có thật không? Nó vừa thật lại vừa hư ảo, nó là đáng nhau bởi "thần", trong cái thế giới khác. Tùy mức độ mà nó ảnh hưởng đến cuộc sống thực tế này.
+Ví dụ sinh tử phù trong truyện thiên long bát bộ là thứ không hiểu sao thấy ở tín đồ đạo mẫu rất nhiều. Cái này người bị trúng đến kỳ là đau khổ vật vả, kết hợp với hồn phách bị thu thì xuất hiện các trường hợp "cơ hành" mà ta vẫn thấy.
+Đánh nhau bằng thần đó là thế giới có đủ công phu của kim dung, pháp bảo trong truyện thần tiên. Cũng giống như người tu đạo luyện công thì nguyên thần đi dần trong tam giới để ra ngoài trên đường sẽ gặp yêu ma, nội ma chặn đường bên trong thì bên ngoài sẽ ứng ra một con người là nghịch duyên. Có thể bên ngoài bình thường nhưng bên trong thân thể người tu là sự thanh lọc giải quyết. Tôn Hành Giả của tây du ký chính là tâm viên, cũng là kim công mà thơ trong truyện nhắc nhiều lần, dùng kim công mà công phá tà ma điểm hóa cơ thể kết đan thành thần chính là cốt yếu của đan đạo.
+Đánh nhau trong truyện tiên hiệp rất dữ dội, kỳ thực cái đấy đúng. Trong thế giới đó có những người một kiếm nát ngân hà, một chưởng tan vũ trụ( cảnh giới của mấy người gần với lão quân ). Ngộ đạo càng sâu thì uy lực càng mạnh, mình mới thấy cảnh hai người một dùng mật chú đạt đến chữ "không" kết hợp bắc minh thần công phá hết những gì liên quan đến nội lực của người kia, rốt cục người kia dùng độc cô cửu kiếm mà phá bỏ được mật chú hợp bắc minh kia. Trong cái thế giới đó lăng ba vi bộ đạp đủ 64 quẻ là đi hết một vòng càn khôn, 10 vạn 8 ngàn dặm một vòng càn khôn cũng một cái nhào lộn cân đẩu vân, là 45 bước chân quy nguyên bộ cũng bao hàm hết thảy mọi chỗ trong càn khôn này, là chu lưu lục hư có thể điều khiển vạn vật vạn tượng vv đây là thế giới mà có người có cả nghìn tỷ phân thân là các thần hồn, có kẻ nuốt người khác mà có năng lực và một phần nhân duyên của người ta nhưng lại không có nhân quả của người bị nuốt vv

@@ -1,0 +1,14 @@
+---
+date: 2025-03-15
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid02q3bXdFeRSTtR199snGhBMakbu7oMkJJvRkfoMw8sS4nSrEibeqZ94XdDm49GhqPwl
+---
+
+Feedback ở kênh xem bài page mới lập, cám ơn mọi người ủng hộ^^
+
+## Hình ảnh
+
+https://scontent.fsgn2-3.fna.fbcdn.net/v/t39.30808-6/474515091_619582410675559_8788840096030178842_n.jpg?stp=dst-jpg_s590x590_tt6&_nc_cat=107&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeGxpuF-IyejXyLCr8OlcI_UUL10dtl3l6BQvXR22XeXoPSNvjLGFdQeStn7u8HtFE-wE_wdxpLPjFi1bKAUnWyP&_nc_ohc=KGgivrlvD4kQ7kNvwFjeGkY&_nc_oc=AdrwkNi4uNTPsAyynBe5Q57KINL7TjQ9MBVbUTdS7yCLTH42Bk_T3eNXExtFyM6z5bg&_nc_zt=23&_nc_ht=scontent.fsgn2-3.fna&_nc_gid=80fZdBb489q-DwF_4s3EHA&_nc_ss=7f2a8&oh=00_Af22SupmsBBK5gepG67a87Q385Ak6I74p6J0r_y1KvKnaw&oe=69F3F205
+https://scontent.fsgn2-3.fna.fbcdn.net/v/t39.30808-6/474455677_619582350675565_6435947311286767608_n.jpg?stp=dst-jpg_p480x480_tt6&_nc_cat=107&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeH6MtJtV50ZccF2EsMOUzBck_dB5VGP5naT90HlUY_mdnYHE0jDTA3CEYF_ExbEWRBzVdbuZk-s1jKPCwTc433O&_nc_ohc=pvzaJ9pL7R0Q7kNvwFpVHrt&_nc_oc=AdrPLtUWrbFRbqe8JFDCSpW7Wby3PFh4X4oTD4by9Av0S3SSeSqm12fR9vxzjNrbnB8&_nc_zt=23&_nc_ht=scontent.fsgn2-3.fna&_nc_gid=80fZdBb489q-DwF_4s3EHA&_nc_ss=7f2a8&oh=00_Af0NDflQlESmDpUmKupfc_2Q7AvG0foAEut21RCkFcoSRg&oe=69F3FABF
+https://scontent.fsgn2-8.fna.fbcdn.net/v/t39.30808-6/474462856_619582060675594_5270935319673144860_n.jpg?stp=dst-jpg_s590x590_tt6&_nc_cat=102&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeExAV9oiudLLwxljgdAKa2n4UOyl_jnq8fhQ7KX-Oerx_O6FWPfXlkXyxLeUP67L9S5dEiPVC6vS3HqttcDuabO&_nc_ohc=Weg9xmkNw_wQ7kNvwEwoHQa&_nc_oc=AdpjfC-tiYrtE6f2qUhllB5WMTfw2DzV6koGBZb-n1GqmgsyAMSJIzwqQout-5w7Hwc&_nc_zt=23&_nc_ht=scontent.fsgn2-8.fna&_nc_gid=80fZdBb489q-DwF_4s3EHA&_nc_ss=7f2a8&oh=00_Af2MTOmp2vAqVHMQKlsgkcdqY_W2rDyJDvKh6zJK6hFHQw&oe=69F3E84A
+https://scontent.fsgn2-9.fna.fbcdn.net/v/t39.30808-6/474498399_619582364008897_4874228025685437317_n.jpg?stp=dst-jpg_s590x590_tt6&_nc_cat=103&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeE09I5M1PvdRo5jtgVlDrpXXF7BRMyZ5xVcXsFEzJnnFXvQ3UCEDvrNv5FygjDNyw1y4o6-y9xS9PhqyGQitnJV&_nc_ohc=XlT01jqL10AQ7kNvwFwGq9g&_nc_oc=AdrwLq-m2HtUPDzLK45GMgbhS6QYgPtDDkSlm3N5lr2XCWFT6xAbpScSJ1dqLnYsBZg&_nc_zt=23&_nc_ht=scontent.fsgn2-9.fna&_nc_gid=80fZdBb489q-DwF_4s3EHA&_nc_ss=7f2a8&oh=00_Af1jLcS9Ufrb2ZqbzRjLDEY4CVxPx5jVE8Mg43T81XAyzQ&oe=69F3FC1A
+https://scontent.fsgn2-5.fna.fbcdn.net/v/t39.30808-6/474441332_619582344008899_7084393205340310440_n.jpg?stp=dst-jpg_s590x590_tt6&_nc_cat=111&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeGQeuh02qhToYKTcrp6tAtiz6dSm4bALa3Pp1KbhsAtrcom1GPC8XVBtNwYo5ZyPaTLE0m1TENMdwc3GXxpmsDZ&_nc_ohc=rzs-0Ks_No0Q7kNvwFcS0CY&_nc_oc=AdpaC3Uyq33M6awp1qdUm53YlQHDIg4tgLNlapg5RRQtMgNR4ErbCGVFGsnt0PchqD0&_nc_zt=23&_nc_ht=scontent.fsgn2-5.fna&_nc_gid=80fZdBb489q-DwF_4s3EHA&_nc_ss=7f2a8&oh=00_Af0WRfepTFYmvH8nOLw-OEK7aMv0ZANz92wrjwGNofHYDw&oe=69F3E423

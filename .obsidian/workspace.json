@@ -1,0 +1,225 @@
+{
+  "main": {
+    "id": "6e446564caf07a8a",
+    "type": "split",
+    "children": [
+      {
+        "id": "7a28f8a947f6cec8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fc309a39b323f398",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "wiki/nguon/ba-lop-vo-linh-hon-he-than-kinh.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ba-lop-vo-linh-hon-he-than-kinh"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "de3a38a69f883a45",
+    "type": "split",
+    "children": [
+      {
+        "id": "d0eb3602cd5a656f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7b3dbf7bebf4f7cd",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "0b992f4380c2e997",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "967b64599773634c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d5945dbda2973639",
+    "type": "split",
+    "children": [
+      {
+        "id": "01deb6f4b16d78f0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c104c7b38afcb9a1",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "wiki/vu-tru-quan/vu-tru-da-chieu.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for vu-tru-da-chieu"
+            }
+          },
+          {
+            "id": "c80ea724a873907a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "wiki/vu-tru-quan/vu-tru-da-chieu.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from vu-tru-da-chieu"
+            }
+          },
+          {
+            "id": "45122d94644893c5",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "f5a117c480eb8a54",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "f9d00bf2ce7b5443",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "wiki/vu-tru-quan/vu-tru-da-chieu.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of vu-tru-da-chieu"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "fc309a39b323f398",
+  "lastOpenFiles": [
+    "wiki/nguon/danh-sach-doc-kinh-boi-phuc.md",
+    "wiki/nguon/y-nghia-nhien-dang.md",
+    "wiki/nguon/tre-tu-ky-tu-thien.md",
+    "wiki/nguon/thien-an.md",
+    "wiki/nguon/chu-tam-an-duc-quan-am.md",
+    "wiki/nguon/su-nguy-hiem-covid.md",
+    "wiki/nguon/trai-nghiem-thich-ca.md",
+    "wiki/nguon/feedback-dich-vu-giau-an-uong.md",
+    "wiki/nguon/qua-trinh-tim-trang-thai-trong-bung-me.md",
+    "wiki/nguon/phap-boi-phuc-tro-duyen.md",
+    "wiki/nguon/loi-the-linh-ung.md",
+    "wiki/nguon/giai-mong-dung.md",
+    "wiki/nguon/so-menh-tu-vi.md",
+    "wiki/nguon/dan-dao-tieu-chu-thien-chan-truyen.md",
+    "wiki/nguon/nguoi-mat-dan.md",
+    "wiki/nguon/dot-roi-hau-het-nhan-lam-hai-vu.md",
+    "wiki/nguon/nhung-chuyen-hu-ao-ve-than-tien.md",
+    "wiki/nguon/kinh-nghiem-so-dien-thoai-bien-so-xe.md",
+    "wiki/nguon/phap-luan-cong-ta-dao.md",
+    "wiki/nguon/thoi-gian-nay-it-di-ra-ngoai.md",
+    "wiki/nguon/phan-biet-chinh-tong-bang-mon.md",
+    "wiki/nguon/phan-biet-cong-phu-phap-bao.md",
+    "wiki/nguon/con-nhan-kha-nang.md",
+    "wiki/nguon/vat-pham-phong-thuy-khai-quang.md",
+    "wiki/nguon/giác-mơ-tôn-ngộ-không-thả.md",
+    "wiki/nguon/tấm-lòng-thiên-hạ-công-hạnh.md",
+    "wiki/nguon/dao-khi-phu-dich-vu.md.tmp.11888.5827872236d9",
+    "wiki/index.md.tmp.11888.ce12177f7d67",
+    "wiki/index.md.tmp.11888.bb0a9170ea54",
+    "wiki/nguon/bat-tien-va-chuyen-mat-than.md.tmp.11888.025d62303b3e",
+    "wiki/nguon/cach-menh-tu-luyen-thay-doi-van-menh.md.tmp.11888.53e59e2272ae",
+    "wiki/nguon/lap-mat-tong-va-y-nghia-truyen-thua.md.tmp.11888.ba3fbf424ca5",
+    "wiki/log.md.tmp.11888.7e837e102025",
+    "wiki/index.md.tmp.11888.1704f526fa72",
+    "wiki/index.md.tmp.16016.792be7a372a7",
+    "wiki/tong-quan.md.tmp.16016.890b83f5f21e"
+  ]
+}

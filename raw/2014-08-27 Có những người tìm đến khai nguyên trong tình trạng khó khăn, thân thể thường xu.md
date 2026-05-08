@@ -1,0 +1,6 @@
+---
+date: 2014-08-27
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid02rFATLph4VLmBoLkEo3wju5KWVjMX6AnVjFk7QZf9aNRpJRtaDr3UDgUnsUDZjeyLl
+---
+
+Có những người tìm đến khai nguyên trong tình trạng khó khăn, thân thể thường xuyên mất cảm quyền kiểm soát. Lúc đến anh em khai nguyên giúp không tiền, không có việc làm thì mọi người xin cho, không có xe thì mấy anh em có góp tiền mua xe đạp điện, off đi ăn mọi người vẫn rủ đi mà không phải trả tiền, điện thoại hỏng anh em cũng cho cái cũ để dùng, sau này có lúc thiếu tiền ăn lại thi thoảng bên mình gửi cho một chút đủ một vài bữa dù lúc đó người gửi tiền cũng khó khăn. Đến khi bán nhà kêu ca rằng bản thân có thể bị cướp đoạt tiền thì còn nhờ anh em làm luật sư để có thể tư vấn hoàn toàn miễn phí. Ấy thế mà rồi sau này anh em vẫn bị bạn ấy chửi chỉ vì bạn ấy kêu rằng đọc kinh nhiều quá, kinh là do chư tổ thuyết, đọc vài biến kinh chẳng mất bao thời gian, chửi rủa đọc mấy kinh thanh tĩnh tam quan không hết tà! Nếu đọc kinh cầu nguyện mà nhanh chóng thay đổi cuộc đời thì tốt quá. Có lẽ sau này bên mình sẽ thay đổi, hôm nay sẽ là lần cuối mình giúp bạn ấy thu lại chút phúc đức từ những nguồn bị mất, hy vọng vạn kiếp đoạn duyên. Bạn còn chửi giết mẹ Lão Quân Jesus giết tất, không biết ai phím cho bạn chuyện này đây.

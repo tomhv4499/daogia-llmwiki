@@ -1,0 +1,7 @@
+---
+date: 2018-09-26
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid0mWwM9up2wiykxviTPzyznoaqoCUQmwXTCAX8Zs568Gi2iAmLnPYKTPZ9XHVzZfcbl
+---
+
+Sáng nay hy sinh vài năm dương thọ để sửa lại chút chuyện mà liền nhớ lại mấy dị thuật của tà môn mà một người trong nhóm tu luyện trước kể. Như chiêu tài thánh nữ cho đám khát tiền vô cùng tà dị. Đầu tiên là phải tìm được người con gái còn trinh dưới 20, được cho ăn uống vui chơi nhất định để có tinh thần cơ thể tốt. Sau đó là tìm một địa điểm phong thủy thích hợp để tế đàn lập trận, tế đàn gồm 108 pháp bảo trong đó có "dẫn hồn linh" bố trí ba trận "tam tài dưỡng sinh trận" kết hợp "thuần âm tế thiên trận". Đến đúng giờ thì thân chủ và cô gái kia được quan hệ, điều quan trọng là tinh huyết của cô gái sẽ giúp vận hành trận pháp và đem lại tài lộc cho thân chủ, nhưng cũng chỉ trong 100 ngày sau đó cô gái đó sẽ chết. Nhưng hiệu quả tiền tài mang lại thì lớn, do vậy vẫn có kẻ bất chấp mà dùng những cái giống thế này.
+Các thuật pháp trên đời đều phải có đánh đổi và nhân quả. Mọi thứ đều có sự bảo toàn, không thể tự nhiên sinh ra tài lộc bởi dòng tiền tài trong thiên địa là cố định, chỉ có đánh đổi bằng phúc đức sinh khí tinh huyết  của chính bản thân hoặc chính người thầy thi pháp. Bàng môn tà đạo thì như ở trên lấy sinh mạng người khác để bản thân đạt mục đích. Bản thân họ có thể tạm thời né nhân quả, nhưng cũng chẳng thể mãi mãi né nó được.

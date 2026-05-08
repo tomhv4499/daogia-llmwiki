@@ -1,0 +1,15 @@
+---
+date: 2020-09-04
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid02yuDEPdobQJP3v3zXvRA4uiki2caWHVmbztzL9wmBeNDxZzpg4pXnz5rzJQw7MXrMl
+---
+
+Cái đèn này mình mua 500$ 13-14 năm, một dạng đèn thần có linh ở bên trong. Hôm rồi lục lại và phải đem vứt đi, nó có linh thật nhưng ở nhà mình lại thu hút âm.
+Trong thế giới tâm linh hiện vẫn có những kẻ tự xưng là chính mà gặp ai là thâu hồn phách người đó, gốc nó là con rết mà phân ra nhiều thân, không ít người nói chuyện hay va chạm nó mà gặp vấn đề. Mình và cậu em còn thấy một phân thân nó ngâm trong hồ đen, có nhiều đường mạch hút hồn phách nhiều người về đó và bị tan thành bổ phẩm cho nó. Thấy có người đã phá, nếu không e là còn nhiều người nữa bị, buồn cười nhất là có cả hồn phách những người xung quanh tưởng như là chơi khá thân với nó. Bên mình anh em mỗi người cũng có một phần, mà thu lại ok. Thảo nào mà có trang khác viết về đạo gọi nó là hấp huyết quỉ
+Mình trước đây từng mua bùa đồ tâm linh và các dịch vụ khắp nơi. Vòng búp bê ở châu phi, puja lửa ở ấn độ, kavach và narvatna nổi tiếng ở ấn độ, bùa chú khắp nơi, các lễ mà phương tây gọi là spell(bạn có thể tìm từ khóa money spell, love spell, properity spell, egypt spell, black magic spell, white magic spell, moon spell vv), những bùa phù do thái. Gần đây mình thấy một số trang fb quảng cáo về bùa nga, bùa tây phương mà mình thấy đấy là loại do thái mua trước đây. Những bùa do thái đấy có thể google từ khóa như kabblah talisman(amulet, seal là hai từ thay thế khác của talisman). Bùa do thái có tốt có xấu, có những đồ dùng phải cẩn thận, nếu mưa phải tìm site thật ổn mới nên mua.
+Thế giới tâm linh hết sức phức tạp, nhất là ở cái thời mà chính tà lẫn lộn. Ở cái thời này chính khí suy tà khí nhiều, bầu trời ở miền bắc cứ nhờ nhờ, con người thìn rất dễ bị hóa hồ ly, đội câu hồn thì đi khắp nơi hòng bắt lính như mấy vụ tai nạn hàng loạt trong nam đã thấy đám câu hồn chờ sẵn.
+Có một thực tế là bao năm qua đây là lần đầu chính đạo trỗi lên ngang được với tà đạo, kết quả sau cùng như thế nào thực cũng khó mà biết được!
+
+## Hình ảnh
+
+https://scontent.fsgn2-9.fna.fbcdn.net/v/t1.6435-9/49899670_567366903690660_802056516570972160_n.jpg?stp=dst-jpg_s590x590_tt6&_nc_cat=106&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeGhXGXG9otpnybayqJwsSPY87Hh9NFJ58vzseH00Unny3lhmTqvw3ayotJkL5iqmng40ATsFf81VZVs5Za2Dri9&_nc_ohc=4rXfyXA0JFAQ7kNvwGtboUT&_nc_oc=AdoiL_XamcyqYezq3GxEHgl7iuYIPeuxjFvEQQXjzbnSbe2SAaYlROSsgiGb3-mBhSc&_nc_zt=23&_nc_ht=scontent.fsgn2-9.fna&_nc_gid=WUc1Bg5gRypHw-WjGdJzKA&_nc_ss=7f2a8&oh=00_Af29xd6v3D6ri0-9sBRlU5_xjZcAo9NdxdGrWHXQT-xAHg&oe=6A155E11
+https://scontent.fsgn2-7.fna.fbcdn.net/v/t1.6435-9/49946658_567366930357324_6129567764806893568_n.jpg?stp=dst-jpg_s590x590_tt6&_nc_cat=100&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeE85T_efQvGe2L_12bF3QAqLQ0Aj0PYhqotDQCPQ9iGqnNSeEb__bF4zjvoTeFozUa6dbqKHFIK5nsrdilsyhez&_nc_ohc=sZuaIXFam0wQ7kNvwHaFuOB&_nc_oc=AdrlB5S-3bNebVIcDShN4U6A4V_iYMCkvFHCvRdPVbnrvvvAoK5U9pA7VadQ7kY-iHc&_nc_zt=23&_nc_ht=scontent.fsgn2-7.fna&_nc_gid=WUc1Bg5gRypHw-WjGdJzKA&_nc_ss=7f2a8&oh=00_Af1ZU7zzIjJWuACaKgD1M60myUJMRg6ZpBh82EQbwQUu-A&oe=6A15424B

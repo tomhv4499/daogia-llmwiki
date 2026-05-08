@@ -1,0 +1,18 @@
+---
+date: 2020-07-19
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid02ezJgwGtLhHtyGUMaDwq35J4CDxCfArMb3gLoyRCqq1Ga913Gvm9uB6yBQSqEPZNUl
+---
+
+Tiết lộ chút về bí mật của đạo gia công phu: Lô xuyên, huyễn cảnh khi tu luyện và làm sao để sớm thoát
+Lô nha xuyên tất hay lô xuyên là một động tác đặc biệt khi đứng thung, nó khiến khí cơ thể vận hành gấp từ mười đến vài chục lần cách đứng bình thường tùy vào sự kết hợp. Xuyên tất là xuyên đầu gối, đây cũng là thuật dùng để thông đầu gối và âm kiểu mạch, có thể khiến người ta ngồi thiền cả ngày mà không tê chân khi đã thông. Lô xuyên đứng đặc biệt còn giúp khí đi vào cốt tủy, mà lâu ngày mùa đông chịu lạnh tốt hơn, xương cốt cải thiện. Lô nha xuyên tất còn một đặc điểm khác đó là kích hoạt sự vận hành của 12 chính kinh và kỳ kinh bát mạch tạo thành đại chu thiên. Lô xuyên không dùng ý dùng tâm để đạo dẫn vận hành, thuần là động tác giữ nguyên mà vô vi nhi vi, bất động thần khí tự vận hành. Cũng có nơi đưa ra công phu và gọi là lô nha xuyên tất, lấy đầu gối làm điểm chính: xin đính chính, lô nha xuyên tất không lấy đầu gối làm điểm chính và pháp đó chỉ là "tồn khởi" của khí công bình thường mà thôi. Cũng có kẻ cầu pháp không đắc chân truyền mà chế ra thủ ý dẫn khí, sau này quay lại mắng chửi đạo môn. Thế nên công phu xưa nay vô cùng khó truyền, trăm năm thường họa may vài người.
+Trương Tam Phong trong huyền yếu thiên cũng có chút tiết lộ về công phu như sau:
+Ân sư dạy cho một công phu, đầu tiên đả thông Cửu Khiếu Tam Quan. Cửu Khiếu có gốc tại huyệt Vĩ Lư, đầu tiên phải từ huyệt Dũng Tuyền dưới lòng bàn xông lên. Dũng Tuyền xông lên dần đến đầu gối, dưới đầu gối dùng công phu phải mạnh. Nhà Phật gọi cách này là Lô Nha, vừa như có trùng bò kiến đốt. Qua gối thì từ từ đến Vĩ Lư, có cảm giác như có vật cứng cản lại. Cùng tiến hành toàn bộ công phu trên, ba đoạn công phu đều có khẩu quyết.
+Ba khẩu quyết đó thuần là động tác đơn giản của lô nha xuyên tất kết hợp khai quan thức, tuyệt đối không có dùng tâm hay phàm ý đạo dẫn.
+Làm sao để sớm thoát huyễn cảnh: đọc chương 21 đạo đức kinh, tên chương này là Hư Tâm. Huyễn này do âm trong thân gây ra. Đoạn dưới đây là Lão Quân dạy anh em tôi, đem so sánh với đan thư đạo kinh lý đạo không hề có sai lệch, hơn nữa còn là bí quyết tu luyện:
+Nên nhớ kỹ, tâm vốn dĩ có âm, nếu đè tâm bằng công phu làm tâm chú ý 1 vật, hoặc 1 việc, thì khá nguy hiểm, nó chỉ tổ làm cho âm trọc trong tâm ngươi nhân cơ hội mà phản kháng lại, 1 ngày ko sao, 2 ngày ko sao, nhưng nếu ngươi liên tục dùng cách tâm ức chế tâm, tâm đè tâm, niệm đè niệm, thì mọi việc sẽ khá rắc rối.
+Chân chính công pháp, là thần khí giao hội, tự nó diễn tiến tất cả, bao gồm cả hòa nhập cái thân, cái tâm của người thi hành vào đó.Cho nên , tại sao đứng thung , bắt ấn, lại ít gây biến chứng nhất.Vì khi làm điều này, tâm, thân, thàn,khí của người hành công đều trong trạng thái vận hành mạnh mẽ nhất, cho  nên âm trọc ko thừa cơ huyễn hoặc được.
+Đọc chương 21 có tác dụng hộ thân tâm, nên sẽ giúp thoát khỏi huyễn cảnh sớm hơn. Muốn ko nguy hiểm, nên nhớ, hãy để thần khí làm việc của vô vi, tâm mà làm việc của vô vi, thì tẩu hỏa nhập ma là chắc chắn.Nhớ, khi nội âm dương giao, thần khí giao, tuyệt ko được dùng thân, tâm tác động vào, nhớ lấy.
+
+## Hình ảnh
+
+https://scontent.fsgn2-11.fna.fbcdn.net/v/t1.6435-9/37335595_463304060763612_5941092844532924416_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeGmqEhMfy3217lWAKlAWjh4WwIjLSir-KJbAiMtKKv4ohBNpoNrYF74-MN1dJ7Kz_PNeImsHoI49c9jxOce2HLb&_nc_ohc=u9OQyR194_cQ7kNvwFHFsYU&_nc_oc=AdpBrszxeU9YPmMAPAHLBAPvWytZn3_ati9v777Q8k9sL17OmiDEbXUgir8uVjk6Fsg&_nc_zt=23&_nc_ht=scontent.fsgn2-11.fna&_nc_gid=PLa1faeI2WKnIdgCP5elsQ&_nc_ss=7f2a8&oh=00_Af2Yk6OHcn3Avz-nmcFjfwqct_1YHHZ_U3Oe40b6Ka6Cmw&oe=6A15424D

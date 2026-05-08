@@ -1,0 +1,10 @@
+---
+date: 2016-11-14
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid0yVWmnsvfNmskUzEwomqG36k6qjqSbCsHdvHq78FRYyQ8Zm9MR7LrTawRbaSuBzUJl
+---
+
+Hôm nay nói về một câu chuyện "tiền duyên" mà có thể sẽ thay đổi suy nghĩ của nhiều người trước nay hoàn toàn
+Câu chuyện thật 100%, có thêm tí tính giải trí cho mọi người cuối tuần
+Có một bạn A mà page biết kể rằng cách đây ít năm có gặp một người( tạm gọi là C) rồi có phát sinh chuyện. Lúc đó A có nhờ xem và đều được cho thấy đó là tiền duyên, có nhiều năm ở bên nhau, được người thân mai mối hứa gả vv. Kể cả C cũng mơ và kể rằng bạn đó là là tiền duyên của A, được bố mẹ hứa gả cho A, và C nói rằng C mơ thấy A chọn người vợ hiện tại mà bỏ C. Nhưng gần đây A nằm mơ và kết nối tất cả thì hoá ra duyên có với C là do bạn A trước nhà nuôi một con chó, và kể cả chuyện bố mẹ kết duyên là do mẹ của bạn A làm một cách nào đó khiến bạn ấy bị dính duyên với con chó này. Bạn ấy kể rằng con chó nhà bạn ấy nuôi có một lần còn được nhà bạn ấy cho đi kết giao với một con chó khác tên B, thời ấy nuôi chó nhật đang thịnh nên người ta thường nuôi kinh doanh. Bạn A cũng kể rằng trong mơ bạn ấy cũng biết cái con chó tên B ấy cũng xuất hiện và có một đoạn tình cảm với C.
+Nói đơn giản ở đây thì tiền duyên này chẳng phải kiếp trước kiếp xưa, nó đến từ ngay kiếp sống này, và với con vật ở trong nhà. Có nhiều clip khi người chủ nuôi nói con chó là "mày chỉ được nhận nuôi" thì nó ngạc nhiên đến khóc, vậy suy nghĩ của chúng nó đều khác cái ta nghĩ và đều cho bản thân là con hay là vợ/chồng của chủ. Nên có nhiều clip con chó rất khó chịu với bạn trai/ bạn đời của chủ. Có nhiều người chủ độc thân nhà nuôi chó đêm hay mơ quan hệ, tra xét kĩ thì đến từ chính con chó. Nếu hiểu kĩ càng nhất chó chính là hồ ly, nó là loài khiến con người yêu quý, khóc thương nhớ khi nó chết và nhiều người coi như con như người thân.
+Và chúng ta phải hiểu ở đây thực tế chả có tiền duyên nào cả, người là người và chó là chó, khi nó có lên làm người thì khoảng cách vẫn là quá xa để có thể tạo thành duyên.

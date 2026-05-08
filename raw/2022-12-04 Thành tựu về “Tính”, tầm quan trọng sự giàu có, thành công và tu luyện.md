@@ -1,0 +1,13 @@
+---
+date: 2022-12-04
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid02D6EGQYd24aeeSygbCoZLJoUnKWCeYasVEZmTtMx4oBP977Jk4e9rTe896qNCG4QZl
+---
+
+Thành tựu về “Tính”, tầm quan trọng  sự giàu có, thành công và tu luyện
+Trước đây trong các công phu của Ad có vài món có thể tạo nên sự thành tựu về “Tính” này. Chỉ có điều hầu như ai đó mà được dạy đến khi họ thành tựu thì đều quay qua chửi hay hại mấy Ad. Bởi vậy sau này hình thành nên một cảm giác “chim sợ cành cong”. Nhưng những người đó họ không hiểu bản chất vấn đề, khi họ có thành tựu thì thành công cũng như tiền bạc cũng sẽ dễ đến với họ trong thời gian đó. Nhưng đến khi mất đi rồi thì họ sẽ không thể nào tìm lại được. Cá nhân vợ chồng Ad sống với một người mà Tính trước đây là mạnh nhất, sự cố gắng để không bị hạ liên tục chỉ có bằng cách mua đồ liên tục và học tập không ngừng. Ngay cả Ad đến tận hôm qua mới gọi là hiểu hết về Tính và cái gì đã tạo nên thành tựu của một số người, đó là nhờ nói chuyện với Ad Thu và Ad Thành.
+Tính trong Tính Mệnh, là cái mà mật tông hay nói đến Tính Không. Xét về Tính này thì trong các pháp vương mật tông quả nhiên là có người đã mang thành tựu nhất định. Cũng có người không đạt như pháp vương dòng Drukpa chẳng hạn. Một khi thành tựu thì tự nhiên công việc sẽ được cất nhắc, tiền bạc sẽ dễ dàng hẳn. Tính này liên quan đến một vài vị trí khiếu huyệt trên cơ thể, trong đó có một vị trí “bản mệnh” mà các sách cổ hay thường nghe thấy lúc đi xem bói, hoặc chính người đạo mẫu hay nhắc đến. Có một điều vui đó là một số sản phẩm của page mang công dụng này như vòng chữ H gần đây và nhẫn vàng túi tiền đá vàng. Tất nhiên công phu Chân Dương và Khai Nhãn đều gia tăng Tính này rất mạnh.
+Tính thành tựu thì hành động lời nói đều tạo ra tác dụng rất mạnh. Đôi khi họ muốn nối duyên với ai thì chỉ qua một lời nói liên kết là thành duyên. Người đối nghịch với họ cũng dễ gặp nạn hay hao suy về sức khoẻ tinh thần. Phải nói Tính chính là mấu chốt của rất nhiều mặt tích cực trong cuộc sống của một con người. Có rất nhiều yếu tố tạo nên sự thành công, mà chắc chắn Huyền Quan và Tính là không thể thiếu ở họ.
+
+## Hình ảnh
+
+https://scontent.fsgn2-7.fna.fbcdn.net/v/t39.30808-6/480242019_636105799023220_2446933317572537251_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeF4A2jRz86P6bK5g42jLfW8cvF7PwSWBhly8Xs_BJYGGQC3W2d7yQmi1OKy70AXjXKlgfm6ss119vO_l9i9gGzt&_nc_ohc=vD50YKAlaTQQ7kNvwGqkOcn&_nc_oc=Ado4tVBXOVDkeG8bk5gK2-R3ktK8iPt6yJ_9GCzzueff4OSdsNhjElfRMe4k9HIYzUc&_nc_zt=23&_nc_ht=scontent.fsgn2-7.fna&_nc_gid=1dxc47YyxZhwjt-RubssGg&_nc_ss=7f2a8&oh=00_Af0qh5tTl2lcsDhyrvOWyQ7moabRx_mvI8YvqF3ru9ynIw&oe=69F39776

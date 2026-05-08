@@ -1,0 +1,15 @@
+---
+date: 2018-09-07
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid02bKg1BSn3KhGoGVwc9f485QRodNL98gdgiaFzMNyRupjvs31k2qY96S4f2NgZnyuKl
+---
+
+Màu sắc ảnh hưởng tới cuộc sống và tu luyện
+Bài trước và nhiều bài trước đây thì mọi người cũng hiểu trung mạch gồm nhiều màu. Và nếu để ý nữa sẽ thấy hệ thống luân xa sẽ có nhiều trường phái và nhiều màu khác nhau. Mỗi một trường phái lại có những dị biệt nhất định về công dụng và tính chất của luân xa kinh mạch.
+Màu sắc khác nhau cũng như chúng ta xài tablet và điện thoại các hãng khác nhau. Người dùng laptop tv hay điện thoại màu sắc thể hiện thiếu chân thực có thể thấy ngay là dễ mơ và thực khác nhau, nặng hơn thì có thể ảo giác hay dẫn tới các bệnh thần kinh nếu dùng quá lâu dài. Ngay hôm trước Ad mới khuyên một người đổi cái máy tính Acer cũ, vì dùng thì các giấc mơ thường rất xa với thực tế, và cuộc sống cũng sẽ có nhiều khó khăn.
+Một người dùng đồ có màu sắc càng chân thực thì càng nhiều lợi ích trong cuộc sống. Có thể biểu hiện rõ ngay từ các giấc mơ và suy nghĩ. Lấy ví dụ nếu không biết chọn lựa một số TV Xiaomi có thể dẫn tới trẻ bị tăng động, điều này cũng tương tự với một số tv khác mà ta không biết chọn. Và chúng ta cũng không thể chọn dựa theo thông số quá nhiều. Cùng một hãng mà cái tablet tần số quét màn hình 120hz lại kém cái 60hz là chuyện bình thường. Đó cũng là một lý do mà page khuyên khách hàng dùng những điện thoại của Apple và Samsung đời mới, vì màu sắc của những máy ấy đều có độ chân thực cao.
+Màu sắc đồ chúng ta dùng càng chân thực thì trung mạch cũng càng tốt. Bởi vậy có những đồ dùng trong cuộc sống việc màu sắc pha không ổn hay kém đều dẫn tới kết quả không hay. Nó biểu hiện ngay cả quần áo và những vật dụng khác. Câu chuyện màu sắc rất là sâu xa, không thể nói hết trong một bài viết và cũng khó có thể tiết lộ rõ ràng. Ví dụ người đạo giáo họ vẫn nói đến ngũ sắc và đá ngũ sắc, nhưng kiến thức phổ thông hiện nay chúng ta đều biết đến màu sắc khi trộn lẫn sẽ cho ra màu khác. Và cái màu hợp nhất ngũ sắc kia thì họ tuyệt nhiên không nắm được, bởi thế nên họ chưa hề biết đến tiên thiên chân thực một cách toàn diện.
+Nghệ thuật màu sắc có thể dùng trong phim ảnh, có nhiều người không phải tự nhiên mà thích xem một số phim Hàn. Cơ bản là vì màu sắc trong phim họ khá là tốt. Trong một số phim Ghibili họ dùng các tông màu trầm dù đa dạng màu sắc để tạo cho người xem một cảm giác nhẹ nhàng bình yên, nhưng bù lại thì nos cũng làm tuần hoàn của chúng ta giảm, cũng giảm đi nhịp điệu cuộc sống. Việc cảm nhận màu sắc là cực kỳ quan trọng, nó có thể hoàn toàn thay đổi cuộc đời của một con người.
+
+## Hình ảnh
+
+https://scontent.fsgn2-5.fna.fbcdn.net/v/t39.30808-6/480293156_636110369022763_8415730576248477763_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeEacgwO75KOM8h00ManJB840msdazg8zqXSax1rODzOpQ-YIer2-MYxOotaMPCaAUn3Ed-kP-eymgiiGYQumoTy&_nc_ohc=1vDTkPvV8WQQ7kNvwEaARiA&_nc_oc=AdrC2O95iVIgmax0nfvmrV1njZyTMOu2UP-zi3oEi4hkbb1-9ZhnIpRQr9b3GkyIw_w&_nc_zt=23&_nc_ht=scontent.fsgn2-5.fna&_nc_gid=kKJl3lZxFw-nHd5tRPNv1g&_nc_ss=7f2a8&oh=00_Af2opYDQhGnsE7V-OPctmq52WTQHeofejc1CGAZEli3Tbw&oe=69F3F2A3

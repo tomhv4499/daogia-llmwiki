@@ -1,0 +1,14 @@
+---
+date: 2015-04-19
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid02eesCoCYTSm1z5b8K6fctFfEjiwFRAmMADb8Y2KXraAf6mPnF3bqyu44UwEHSK7nHl
+---
+
+Một bài viết về ba ngày học nhãn của một bạn, khá dài nhưng lại rất nhiều thông tin và cảm nhận. Bạn này là bác sĩ, việc học nhãn đã phát triển những gì thì mời mọi người xem 7 hình ở dưới nhé
+
+## Hình ảnh
+
+https://scontent.fsgn2-8.fna.fbcdn.net/v/t39.30808-6/480215061_635481109085689_6368059657037148548_n.jpg?stp=cp6_dst-jpg_s590x590_tt6&_nc_cat=102&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeESjbRnATc0EVNoOLywC_yGBJHwur3KY9kEkfC6vcpj2ce8BJ1SwaREPkIABQfAe10rCCsNRibrZ7xJBLf37bR_&_nc_ohc=9hN4YK_Gx0QQ7kNvwHYPDnL&_nc_oc=AdqLtMHx0c0V7E0ivTIEXLriWw9QzACVibMarSEVR935KLnE-Kei7NifJr8yUx_38WQ&_nc_zt=23&_nc_ht=scontent.fsgn2-8.fna&_nc_gid=1OHZ4xfBmJzhNenRc-4uEQ&_nc_ss=7f2a8&oh=00_Af1x_ckgMiBkhZOM2ZBWWVKIgbgVlRsVaf2rrvVoi45RAg&oe=69F3B028
+https://scontent.fsgn2-5.fna.fbcdn.net/v/t39.30808-6/477569750_635481345752332_808635986181312003_n.jpg?stp=cp6_dst-jpg_s590x590_tt6&_nc_cat=111&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeENvIC4xncDgJEuvyYxE9TXDyeaefEyPcAPJ5p58TI9wF4_fKJv4M8WGQDuDkyC_oqJrNmb0VvRwVcTEPyaqb0s&_nc_ohc=p0W5K1qVs2QQ7kNvwFn1ypc&_nc_oc=Adr7HWNEKCYaThlAhDVXGzZ8Ew3cwwAOwoiWX9geNXN5JhTJnwbulS7kKpn9aj88-Lk&_nc_zt=23&_nc_ht=scontent.fsgn2-5.fna&_nc_gid=1OHZ4xfBmJzhNenRc-4uEQ&_nc_ss=7f2a8&oh=00_Af1vZb_jnlVwcPBiYHP8u1NnUr9beWJwu2cWjIA7OwkrpQ&oe=69F3A24A
+https://scontent.fsgn2-9.fna.fbcdn.net/v/t39.30808-6/480215922_635481162419017_1636312674683542243_n.jpg?stp=cp6_dst-jpg_s590x590_tt6&_nc_cat=106&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeHn4erbb8o-gZKZ2YHyWLcQpS9I2bvfEF2lL0jZu98QXXskAIugVlil8yxv2VU05Lhc8r5Lpu3Ig8yo0xIx17Fb&_nc_ohc=0nRI4Z0q3dIQ7kNvwGjWXpd&_nc_oc=AdppYlJebAj5MK5pG-9dJ2LRBNHmtxuqYjr8gmpDf_6Q_HQOZWAm0WRhDnjWL8i-OLI&_nc_zt=23&_nc_ht=scontent.fsgn2-9.fna&_nc_gid=1OHZ4xfBmJzhNenRc-4uEQ&_nc_ss=7f2a8&oh=00_Af2oTqBzqWJdoFXpgMH6vzeT9Y5ShxOJSLKVnQ4DyKvkPA&oe=69F3A23B
+https://scontent.fsgn2-7.fna.fbcdn.net/v/t39.30808-6/477565695_635481325752334_2849355028772382891_n.jpg?stp=cp6_dst-jpg_s590x590_tt6&_nc_cat=108&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeFB-jyNlFIcqzBI-kWMcqZ75f1gmtno4xXl_WCa2ejjFTNlycTCYl0BzDMs7o1rtG-0Q4OD2b0hZXIaAPXCzojx&_nc_ohc=s_-BkV-UK4gQ7kNvwEAZ-cs&_nc_oc=Adondg1UT5Y84WeS-E4HkDT9SoetwTtoFPKWl4Qzjyn87bRvdRsXMJL9ooS5epXhZWg&_nc_zt=23&_nc_ht=scontent.fsgn2-7.fna&_nc_gid=1OHZ4xfBmJzhNenRc-4uEQ&_nc_ss=7f2a8&oh=00_Af0XK3mBuAn7gXcqux5MXHjnyG_Thw2FLCsEfkTpp9aukA&oe=69F3A8E0
+https://scontent.fsgn2-10.fna.fbcdn.net/v/t39.30808-6/477586257_635481115752355_5371427549770592570_n.jpg?stp=cp6_dst-jpg_s590x590_tt6&_nc_cat=109&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeGGKYZoXrORiPod70aTwBhzEgftOxkPL-gSB-07GQ8v6K9ERBaYKIVLlNzdQRc9Jdqy0H3gA3KFpyoCrpQmnfn_&_nc_ohc=4JgM2PWpRyUQ7kNvwH0tyPw&_nc_oc=AdpxEp5PBfWJqmoFMnqqxxgp0qPzI7mUVsTfNajZmJ5Ak4Z_nCYfoDPCszNFISqbpfE&_nc_zt=23&_nc_ht=scontent.fsgn2-10.fna&_nc_gid=1OHZ4xfBmJzhNenRc-4uEQ&_nc_ss=7f2a8&oh=00_Af2JEN83r9V-jp46bZWg1Z5ZuVCa7kYXszmCjAbv3EpZrw&oe=69F3B2BB

@@ -1,0 +1,9 @@
+---
+date: 2025-10-28
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid08XWFxW3V8M5ktTzgxRS1WBMqYq1AieduRmD4fNoGbh7LH6AAunqW2Xnn7sLnVqcUl
+---
+
+Giải nghĩa đơn giản “ Nhập Tâm” trong khoá học về nhãn và sai lầm bản chất văn hoá đạo gia
+Mình và Ad Văn Thành đều có thể tính là học viên. Ad Thành là dân vẽ kiến trúc nên có một số vấn đề dễ tiếp cận hơn mình nhiều.
+Nhập Tâm ở đây là thu thập dữ liệu và sữa chữa khiếm khuyết của não. Bằng một phương pháp cực đơn giản để đem các sự vật nhập tâm, rồi diễn hoạ lại trong não. Bằng phương pháp này chúng ta dễ dàng hình dung các vật thể hơn, nó tiệm cận với những người có khả năng xuất sắc trong bộ môn hình học hay hội hoạ. Việc này hạn chế cực lớn khả năng bệnh alzeimer của chúng ta và sửa chữa một số hạn chế của điểm vàng trong mắt một số người.
+Phương pháp nhập tâm này cũng hạn chế luôn sự ảnh hưởng của nhãn tôn giáo. Nó cho chúng ta cái nhìn thực tế và hướng dần tới bản chất sóng hạt của mọi sự vật hiện tượng. Do vậy như đã nói ở comment hai bài trước, người có nhãn bậc cao là những người châc chắn thành công. Kết quả trả về thường là khác hẳn với tâm linh tôn giáo tu đạo. Ví dụ cái “thái cực nhất khí” mà Ad mượn để nói nói vài bài trước thực tế nó là “đá-stone”, nó chả hề liên quan gì đến khí. Cái này nó phù hợp với “Liên Sơn Dịch”, khi mà gốc tiên thiên là quẻ Cấn. Ngay tại trung quốc việt nam, dân dịch lý vẫn cho rằng Liên Sơn mới là cổ dịch chính thức và xịn nhất mà thất truyền. Ngay trong văn hoá cổ trung quốc cũng có truyền thuyết Nữ Oa đội đá vá trời đấy thôi, vá không phải bằng khí mà là bằng đá. Ngay đến tổ của Đạo Gia là Tề Thiên Đại Thánh cũng sinh ra từ đá, tổ mạch của thập châu tam đảo ngay từ bài thơ đầu là núi Hoa Quả, chính là núi đấy thôi. Hai câu chuyện đó sơ sơ chắc chưa để cho đám bảo thủ dốt nát biểu vấn để, nhưng đủ để đa số thấy sự logic với Liên Sơn Dịch và cái Ad thấy. Văn hoá trung quốc sau này dựa vào Khí, nhưng đó không phải là gốc.

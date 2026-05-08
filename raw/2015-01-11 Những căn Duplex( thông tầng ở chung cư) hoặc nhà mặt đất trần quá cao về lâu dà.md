@@ -1,0 +1,15 @@
+---
+date: 2015-01-11
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid02WTun7KvQHjg9P7gnd14rGrnkEyNoAWkYm5qvhdcLVUfiUNjJcy7udRaw2AMWL8Mgl
+---
+
+Những căn Duplex( thông tầng ở chung cư) hoặc nhà mặt đất trần quá cao về lâu dài đều không tốt cho cuộc sống vợ chồng. Phải nói là nó rất đẹp, nhưng cũng có những hạn chế nhất định trong cuộc sống.
+https://www.facebook.com/groups/Nghiennhaa/permalink/1220098671747128/
+
+## Hình ảnh
+
+https://scontent.fsgn2-7.fna.fbcdn.net/v/t39.30808-6/468809889_2040440079703306_5115802500541361067_n.jpg?stp=dst-jpg_s590x590_tt6&_nc_cat=100&ccb=1-7&_nc_sid=f7fc3c&_nc_eui2=AeGtW1frzAPCLbFg53UDe3aEzpsKYO64CdXOmwpg7rgJ1cTYdNPQaDYJ4X1k6AWpyMk10MGU7HCWVy2gpzIch5xT&_nc_ohc=vQL6Xqc7oYoQ7kNvwEocDJc&_nc_oc=AdrOS4xm7xJmNQOFZTRnuuLtaPChqcfru5jcF_aQZKeGybTWX-h-Kh9wp27Qlc-g3_A&_nc_zt=23&_nc_ht=scontent.fsgn2-7.fna&_nc_gid=S3lngVgYg8-M5h2kwJhZ-A&_nc_ss=7f2a8&oh=00_Af3Fg8xEdYQ49xV7_opdQsCw0PPgpnkFWMgzoaBCWBcHzA&oe=69F394A1
+https://scontent.fsgn2-7.fna.fbcdn.net/v/t39.30808-6/468761748_2040439949703319_2971993022584643452_n.jpg?stp=dst-jpg_s590x590_tt6&_nc_cat=108&ccb=1-7&_nc_sid=f7fc3c&_nc_eui2=AeHHCUTQO0haUBlmgqGN4HbwQSq86G8BHmVBKrzobwEeZWlq5ohPFxnLwb7ZU631iJOz7PVQApW7XB-HsEF8FlBO&_nc_ohc=mgkY877l058Q7kNvwFIY5su&_nc_oc=AdpNNWTw0vHGZs_QWod0PWT2dbs0fXp0Tb8a7_snvFmbAiz8BCXMydVZ37pEr7ycxIg&_nc_zt=23&_nc_ht=scontent.fsgn2-7.fna&_nc_gid=S3lngVgYg8-M5h2kwJhZ-A&_nc_ss=7f2a8&oh=00_Af1iS8IM5ajs3Awdk84CRg9fTBIjlOAtO4-vT8gCIq6-NA&oe=69F38617
+https://scontent.fsgn2-3.fna.fbcdn.net/v/t39.30808-6/468696454_2040440106369970_584506845973973166_n.jpg?stp=dst-jpg_s590x590_tt6&_nc_cat=110&ccb=1-7&_nc_sid=f7fc3c&_nc_eui2=AeG_1pqMmH9_BWVloOAwA1raCJQMLNJsF84IlAws0mwXzqPwL2ahqmtvf22HFnb2xkQy0WJ-ySppBMGBSmHz3rGZ&_nc_ohc=RfB9sTZHbjAQ7kNvwFqSVcu&_nc_oc=AdoTRMkj0TtLPL7q0tS07_1IT8BGqfd_91s-Lb2-kwxZlGziQSgTg64PClsfSuhMsYw&_nc_zt=23&_nc_ht=scontent.fsgn2-3.fna&_nc_gid=S3lngVgYg8-M5h2kwJhZ-A&_nc_ss=7f2a8&oh=00_Af0JGFv4ixTeVcRtbGyGFXAKCvkRzZ6zTYDBkQrDi6IClg&oe=69F394D5
+https://scontent.fsgn2-4.fna.fbcdn.net/v/t39.30808-6/468739001_2040440059703308_1838995699829879449_n.jpg?stp=dst-jpg_s590x590_tt6&_nc_cat=101&ccb=1-7&_nc_sid=f7fc3c&_nc_eui2=AeFEDduNA05ZK8e9JuapaHAfwlEfd3k0LrzCUR93eTQuvD6rtGkqc074MRKRBpDegMuFwpzYB0EPfw7yyd-JLccf&_nc_ohc=fm4eE03V7GwQ7kNvwGNiCQ9&_nc_oc=AdrySWLeJwGo823kXefGHiTiFMpMTsUHyWN-cTTYsAwi0h1UJo4WHtyfPMiAXSG2xJc&_nc_zt=23&_nc_ht=scontent.fsgn2-4.fna&_nc_gid=S3lngVgYg8-M5h2kwJhZ-A&_nc_ss=7f2a8&oh=00_Af0YLuSo4c4SfTkwDDthp_2ZPCoX2t8mXnQKTDV8aCvR7Q&oe=69F39B27
+https://scontent.fsgn2-10.fna.fbcdn.net/v/t39.30808-6/468732533_2040439996369981_4409672059705228547_n.jpg?stp=dst-jpg_s590x590_tt6&_nc_cat=109&ccb=1-7&_nc_sid=f7fc3c&_nc_eui2=AeGei2t4XOimihMDJmci-HbzTl4yKlg1ojROXjIqWDWiNP9P8E7JlsFTN_Oo76NrTVLwMqdlmrwN-NNMeeizNPIx&_nc_ohc=1ugS6SyAO3UQ7kNvwGr1JZQ&_nc_oc=AdoHkAyvFtNhHgXqs2pFib1ybA0eL3Q0CvimmbjReNyEgj7P0YNbIp3AeFlwEvRfCz8&_nc_zt=23&_nc_ht=scontent.fsgn2-10.fna&_nc_gid=S3lngVgYg8-M5h2kwJhZ-A&_nc_ss=7f2a8&oh=00_Af0DcLdOvGB8eHffhf7J57EUDVICs_LByxoy4Obfvtfw2Q&oe=69F3AF10

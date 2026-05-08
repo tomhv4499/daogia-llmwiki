@@ -1,0 +1,12 @@
+---
+date: 2017-07-29
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid08xd9SMGkVM9NGJWrAPNFx3q1wfZxK5duG1ihmZNmoVfuAEYmwLSTodHM6kPkkytBl
+---
+
+Câu chuyện Lão Quân tôn giáo mà thời tu đạo mình được kể và lợi ích to lớn của giá trị thặng dư
+Hôm nay kể tí chuyện thời mình tu đạo giải trí nhé. Cuối sẽ có nói cái giá trị to lớn của dòng nuôi dưỡng.
+Sau khi nhận công phu từ trung quốc hơn một năm thì là lúc mình có một nhóm đồng tu. Vào 2012 thì là lúc thông linh và công phu được Lão Quân của đạo giáo dạy trực tiếp. Trong quá trình dạy đấy khi hiểu về đường hoàng đạo thì “lão quân” ( để trong ngoặc kép vì đây là người đoạt vai, không phải xịn, ông xịn không liên quan gì tôn giáo) đó tiết lộ bản thân lão chính là Tề Thiên Đại Thánh. Lão/ Bà này kể rằng thủa sơ khai dựa vào thiên tính mà tu đạo, lúc bắt chước núi lúc bắt chước cây. Có lúc bắt chước hỏa kỳ lân thì ông/bà ấy có được hoả nhãn kim tinh. Cái quạt ba tiêu là ông / bà ấy vặt lá chuối( ba tiêu tiếng hán đúng lá chuối ở thái cổ). Và Tề Thiên bảo mình là thánh nhân đầu tiên
+Tất nhiên trong đạo gia bí mật này chỉ bọn kim tiên mới được biết. Nếu ai tinh ý có thể để ý hoa quả sơn là gốc tam đảo thập châu, là tổ mạch của tiên gia đạo gia. Tên khác của Tề Thiên này là Mẹ Tự Nhiên, trùm các thể loại tôn giáo trên trái đất này.
+Câu chuyện tiếp nói tới công dụng to lớn của dòng nuôi dưỡng nhé
+Thời đầu 2012 thì Lão Quân này dạy và tinh thần anh em hồi ấy rất mạnh mẽ. Thế rồi trong lúc tu thì có thằng thần tài Triệu Công Minh ( tất nhiên qua thông linh) đến bảo: tu luyện lúc quan trọng không được nhận thừa kế. Và sau đó mình một cách thần kỳ bị vứt giấy khai sinh, dùng đủ mọi cách không tìm lại được và bà cô út được “tạm” đứng tên đất ông bà để lại. Bà cô út trước đó đau ốm liên miên, tưởng chừng như ung thư trong người rồi. Nhưng từ khi được đứng tên đất thì sức khoẻ bà thay đổi một cách thần kỳ, bệnh tật bay mất tiêu. Đó là bởi cô út của mình nhận được dòng nuôi dưỡng từ tổ tiên qua mảnh đất ấy mà thay đổi. Còn mình thì cắm đầu vào cái thứ ba lăng nhăng, mãi cho đến sau này mới dứt thoát ra được.
+Lời bàn : đạo đức kinh thì nói rõ “tuyệt thánh”, sau này tôn giáo thì vẽ vời thánh nhân. Mình từng nói và đưa dẫn chứng đạo đức kinh là tiền thân chủ nghĩa Mác. Ông là người ngay từ đầu, không phải Khỉ. Và qua câu chuyện trên mọi người cũng hiểu phần của mình xứng đáng được hưởng thì nên lấy, nó không chỉ đơn giản là cái tài sản hữh hình thôi đâu. Chuyện hồi ấy thì đầy, ai muốn hỏi gì cứ hỏi, thích thì có dịp mình kể

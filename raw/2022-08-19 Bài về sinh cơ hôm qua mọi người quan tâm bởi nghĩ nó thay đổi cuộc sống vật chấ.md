@@ -1,0 +1,7 @@
+---
+date: 2022-08-19
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid02boJZ2ij2CXVNAP2mfwy2BBrTHjToZ9g3hCwz1YXc6j2KAvwxGeJrTUQELC9rXGcsl
+---
+
+Bài về sinh cơ hôm qua mọi người quan tâm bởi nghĩ nó thay đổi cuộc sống vật chất mạnh. Dù có thuận hay trái chiều thì rõ ràng sâu trong tim mỗi người vẫn quan tâm đến vấn đề này lớn. Nhưng thực chất trong phần sinh cơ thì phương pháp chữa lành đáng giá hơn cái đấy gấp trăm nghìn lần. Dựa vào phương pháp đấy mà mình giờ thay đổi nhiều: không còn thích màu xanh lá cây như trước mà lại những màu tươi sáng hơn, đã lần đầu tiên ăn rau sống vớ bún ốc mà thấy ngon, đã rất lâu không có quát con một tiếng nào, không còn ngại đếm tiền vv Đó là những việc thay đổi con người. Còn về mặt những thứ đeo bám như việc liên quan đến tu đạo tôn giáo gạt bỏ rất nhiều nhờ phương pháp này, sửa lại rất nhiều việc quá khứ. Đấy mới là công cụ có thể thay đổi nhân quả mạnh mẽ, thay đổi cả lịch sử bản thân vô lượng kiếp. Đơn giản ví dụ một đứa trẻ bị đè nén, miệt thị xúc phạm thì nó sẽ xuất hiện tâm lý phản kháng, đứa nào mạnh thì lớn lên lúc quan trọng sẽ phản ứng gay gắt mà ảnh hưởng công việc cuộc sống cho đến gia đình. Cá tính tưởng hay mà tác hại cũng không hề ít.
+Mình bây giờ rất khác trước đây. Nếu trước đây biết một kiếp nào ngon sẽ có tí cảm thấy hay. Nhưng mới đây nhớ lại hai kiếp tu đến tận cùng bên đạo lập tức sửa lại hai kiếp đó không tu gì luôn. Thay đổi con người mới là khó nhất!

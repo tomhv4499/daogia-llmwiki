@@ -1,0 +1,12 @@
+---
+date: 2024-06-25
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid02Xec1L3Hk5Dpamam5Fmwqp4sEs2MFeocP2v1BNAqrvkMMePK6UGTnDNEaTnvTr8mAl
+---
+
+Tai họa khi tiếp xúc với tâm linh
+Hơn mười năm qua mình gặp không biết bao nhiêu người tìm hiểu tâm linh mà gặp họa: mất tài sản, gia đình lục đục, tai ương bệnh tật vv.
+Bản thân mình hồi còn học đại học mua rất nhiều bùa từ các dòng do thái, châu phi, hồi, ấn độ, trung quốc và cũng gặp nhiều tai họa. Cách đây không lâu khi lục lại được một cái bùa do thái thì mới biết nó là tà, vợ mình xem lại thì đen đủi một thời gian dài dẫn đến cả người thân bệnh tật tai họa cũng từ nó một phần. Cũng có những món đồ thời đó mà mình cùng bạn thân mang theo rất đen đủi một cách kỳ lạ.
+Sau khi người nhà bị bệnh mình từng tìm đến một ông thầy và được khuyên là làm di cung hoán số, làm lại bát hương. Kết quả mãi sau này chục năm mới nhận ra bát hương bị người ta yểm, có những khoảng thời gian mà mình với mẹ cãi nhau suốt và luôn cảm thấy có điều bất thường, như ai đó luôn đẩy hai mẹ con cãi nhau vậy. Trong thời gian đó mình cũng từng nhờ thầy khác chữa bệnh cho người nhà, ông thầy dẫn mình và anh bạn lên đền kiếp bạc, lúc bước vào cả hai đều toát mồ hôi nhờn nhờn rất lạ. Mấy hôm sau đi về thì chính ông thầy đó nói với một bạn là dẫn hai anh em mình lên ra mắt lính, nhưng vì một lý do nào đó mà không được chấp thuận
+Khoảng thời gian sau đó mình có mua ngải cầu tài. Thời gian này thì lại đen liên tục, có những lúc nhìn thấy trong nhà có một lớp như khói mờ. Mình liền lấy một trong 72 phù trấn trạch của Thái Thượng Lão Quân thỉnh được bên trung quốc dán lên.  Ngay sau đó mẹ mình đang ngủ thì bị "ai đó" dựng dậy bảo bóc lá phù ra ngay thì sáng hôm sau mình đã đem cây ngải đi vứt, vứt bỏ cái ngu.
+Sau này khi tu đạo, rồi lập khai nguyên này cũng không ít lần có người vào đây dùng bùa hay pháp của họ phá, có người công khai viết hẳn trên khai nguyên hay qua tin nhắn, nhưng nhiều người lại làm sau lưng. Trong đó có nhiều người chỉ nói chuyện bình thường mà về họ đã làm vậy.
+Mình là như vậy, người có một số đặc điểm giống do tiếp xúc tâm linh thì rất nhiều. Có rất nhiều người trúng bùa ngải do va chạm, có người đến thầy thì ngay lập tức bị phán rồi về nhà đã mang theo âm vong, hoặc có trưởng hợp tiếp xúc do cảm thấy người ta có khả năng rồi từ đó trúng tà, bị hút khí hút phúc đức từ chính những kẻ mình giao tiếp. Vậy nên tiếp xúc tâm linh hết sức cẩn trọng!

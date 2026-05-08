@@ -1,0 +1,25 @@
+---
+date: 2020-12-27
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid02R2jLmfPvrQemNZQy9HvFeC9jrKpwzWH3CbQ6wb3FTbVYDgYVYVmrJzHWGu9SRQhul
+---
+
+PHÚC ĐỨC- CÔNG HẠNH- NGHIỆP- SỰ TÔN THỜ!
+(Mở dịch vụ xem tên, tài vận, công việc, tình cảm, hôn nhân, nhà cửa, xe cộ qua góc nhìn phúc đức, công hành, nghiệp)
+Chủ đề này trước đây mình đã từng đề cập 1 lần nhưng lần này sẽ đề cập lại ở góc độ dễ hiểu hơn cho mọi người.
+Kim chỉ nam ở trong rất nhiều giáo lý tôn giáo đều phần đa hình thành các khái niệm, phúc đức, công đức, nghiệp (karma)… từ đó phân định nguồn gốc, tầng lớp, giai cấp của các tầng lớp trông xã hội. Hệ thống đánh giá này như 1 bộ khung để neo giữ con người ở các cấp bậc cố định. Hay nói cách khác: Con vua thì lại làm vua, con sãi ở chùa thì… Hay dù cùng một điều kiện cố gắng, có người lại đạt được thành quả vượt trội còn bản thân thì không được may mắn như vậy.
+Dẫn động cho việc nghiên cứu sâu hơn về phúc đức, công hạnh, nghiệp được xuất phát từ quá trình xem xét bản chất của sự may mắn là gì? Như thế nào được gọi là may mắn.
+May mắn chính là trạng thái mà khi 1 cá nhân, đối tượng nào đó đối diện với các vấn đề khác nhau, bằng sự chuyển đổi, huy động nào đó mà học có đầy đủ công cụ, điều kiện… để giải quyết vấn đề đó 1 cách thuận lợi. Đó chính là may mắn.
+Hay nói 1 cách khác, may mắn chính là biểu hiện của sự tích luỹ thế lực, nguồn lực của 1 cá nhân trong các điều kiện cụ thế.
+Vậy thế lực, vật lực đó là gì? Đến đây, chúng ta mới bắt đầu chạm đến nguồn năng lượng phúc, đức, công hạnh và nghiệp.
+Công: Chính là công lao, công sức. Dùng thời gian, sức khoẻ, tinh thần, sức lao động, tiền bạc, tài sản, các mối quan hệ để xây dựng, vun đắp, tích luỹ 1 điều gì đó.
+Hạnh/ Đức: Trong văn hoá ngày xưa sẽ thường giới hạn cái “hạnh/ đức” thông qua việc cứu rỗi những người xung quanh nhưng xét ở 1 góc nhìn cao hơn, “đức/ hạnh” đối với con cháu thì nó còn bao hàm những ý nghĩa, nội hàm rộng rãi hơn: đặc điểm di truyền gen, nghề nghiệp, tư tưởng gia truyền, sự ghi nhận đóng góp của cá nhân hoặc của đời trước trong xã hội, các mối quan hệ xã hội, tài sản, nhà cửa, đất đai, tiền bạc, vị trí xã hội, thừa kế, chế độ thụ hưởng…. Hay nói cách khác nó chính là những thứ mang “năng lượng tốt, ảnh hưởng tốt” đối với 1 các nhân hoặc 1 nhóm người nhất định- “sự yêu thích được công nhận”.
+Phúc: Phúc chính là phần giá trị gia tăng, phần thặng dư, phần hưởng sái tốt mà đã tích luỹ, gây dựng trước đó. Ví dụ như gia đình bạn ngày xưa vì có công mà được chia 1 phần đất, đến nay bạn được thừa kế thì trước tiên bạn được thừa kế công, và đức nhưng phần công đức này không còn nhiều mà cái bạn hưởng chủ yếu là “phúc”. Phúc là sản phẩm tốt sinh ra sau sự tích luỹ, kết hợp tốt.
+Nghiệp: Nghiệp là toàn bộ những hành động, tích luỹ, vật, cá nhân,…. Gây ảnh hưởng không tốt đến cá nhân hoặc 1 nhóm cá thể nhất định. Ví dụ: Việc ngày xưa trong gia đình có người vượt tuyến nên bản thân rất khó để được nhận vào các lực lượng chính quy đó cũng chính là nghiệp!. Đừng hiểu nghiệp 1 cách quá nặng nề, nó sinh ra hàng ngày và được xác định thông qua “ ảnh hưởng không tốt của nó”!.
+Nói đến đây, chắc chắn nhiều người sẽ lại thuyết giảng rằng phải sống thế này, phải sống thế khác mới đúng nhưng hãy nhìn ở góc độ vĩ mô. Việc “có công, hay làm lợi” cho 1 nhóm nhỏ thì cũng vô tình hay hữu ý gây phương hại đến các tầng lớp hay lực lượng khác. Chính vì lẽ đó “ công hay tội”, “đức hay nghiệp” nó khác nhau ở góc độ nhìn nhận và nó cũng chỉ là tương đối.
+Bên cạnh đó, tại sao có rất nhiều người hay đi thương hại, giúp đỡ người khác mà bản thân và con cái vẫn khổ vẫn chịu nhiều tiếng oan? Nhiều người nói là nghiệp lực gia đình. Nếu nói như vậy bản chất, họ đều là những thành phần dị tín và chỉ mướn những thế lực vô hình mà che giấu đi sự thiếu hiểu biết của bản thân! Sự giúp đỡ không công, chỉ dạy cho người khác vô tội vạ, không được coi trọng khiến người khác cảm thấy họ bị dạy đời và chắc chắn ngày nào đó họ sẽ tra đũa bạn!
+Việc đưa ra những khái niệm nay ở đây, mục đích chính để xem xét nguyên nhân và quản lý “rủi ro” và tác động của những điều trên với cuộc sống của bạn.
+Những bài viết sau ad sẽ có chỉ dẫn thêm rõ hơn cho mọi người về các khái niệm nay. Còn hiện tại, page sẽ mở thêm các dịch vụ xem công việc, hôn nhân, tài vận, xe cộ, con cái, mộ phần, tật ách, nhà cửa… dưới góc nhìn phúc, công hạnh, và nghiệp. Đặc biệt sẽ có cả mục xem TÊN LUẬN THEO PHÚC ĐỨC, CÔNG ĐỨC CỦA DÒNG HỌ, CHA MẸ, BẢN THÂN TỔNG QUAN! Chi phí vui lòng ib AD Tuấn Anh (đã về sau khi dỗi vk đi bụi về )
+
+## Hình ảnh
+
+https://scontent.fsgn2-5.fna.fbcdn.net/v/t39.30808-6/480867354_639537362013397_7063578457294133679_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=104&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeHsKXjpxyGVDX8dqbaY7gTeboaXRTjkChduhpdFOOQKF5P4CPHH5Xes3NGlC_Qygx6CLBtBJjHEr3SaU0nv6SD6&_nc_ohc=FD0YW-n2HNMQ7kNvwGysw6x&_nc_oc=AdrWU4c9OQjG8L07wfN3P5TufzTNR2hzqsJ94VvkVwIdiU-5HVetEaz5IwmID33PDvk&_nc_zt=23&_nc_ht=scontent.fsgn2-5.fna&_nc_gid=y87nSmSQwMulWudz8_L8pw&_nc_ss=7f2a8&oh=00_Af2AcmtIi_XVlK-lp4GpoBL3CT-VbpR-OZQGeoBwS-sq0Q&oe=69F3787B

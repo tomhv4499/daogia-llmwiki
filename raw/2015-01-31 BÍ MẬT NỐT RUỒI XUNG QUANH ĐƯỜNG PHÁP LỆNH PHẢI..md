@@ -1,0 +1,36 @@
+---
+date: 2015-01-31
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid02Ng7FStamdCovSo3LTfXykh9v1YJ6BPadppAfzecT6QYmxWZK6vpR5WPFR7SR87JYl
+---
+
+BÍ MẬT NỐT RUỒI XUNG QUANH ĐƯỜNG PHÁP LỆNH PHẢI.
+Người này là người có hoài bão lớn, không muốn trói buộc bản thân với hiện tại, thích học hỏi, trải nghiệm, đi đây đó. Tuy nhiên, họ cũng là những người bị cảm xúc chi phối nặng nề, giàu tình cảm, dễ rơi vào luỵ tình, dễ tin người, đôi khi bị lừa gạt mà không hề biết.
+Dù bề ngoài họ không thực sự hoà đồng, họ ngại chia sẻ hoặc kể quá nhiều về mình, họ có nhiều vấn đề muốn giữ kín cho mình, cảm thấy lo lắng khi người khác quan tâm quá sâu về mình, cảm thấy không an toàn. Họ lúc đầu sẽ khiêm tốn và nhút nhát và mất nhiều thời gian để làm quen và khi đã dành tình cảm và tin tưởng họ rất nhiệt thành và mẫn cán. Họ là người rất rõ ràng, không thích những thứ quá phức tạp, quá chi li. Trong các mối quan hệ họ ưu tiên cho đi trước hoặc ít nhất không phiền ai, họ chỉ thực sự nhờ vả người họ tin nhưng đôi khi tin quá lại hay bị phản bội, nói xấu. Với những việc thông thường họ dễ quên nhưng những kỷ niệm gắn với cảm xúc mạnh họ nhớ rất lâu và dễ bị ám ảnh. Họ có tính cạnh tranh cao, có sự so bì ngầm, vẫn là người có chữ tín, cảm thấy rất khó chịu khi đã hứa hoặc đặt mục tiêu mà không làm. Trong tình cảm và gia đình họ rất cố hữu, dù ai làm chưa tốt với họ, đã là người thân và người họ yêu họ sẽ bảo vệ sống chết, không bỏ rơi người thân, dù họ cũng không khá khẩm gì, họ yêu cầu sự tập trung cao trong quan hệ tình cảm nên tính chiếm hữu và sự kiểm soát của họ khá lớn, đôi lúc hơi áp đặt, lời nói cũng không được khéo léo nên dễ mất lòng.
+Họ có cảm xúc cá nhân rất mạnh nên khó giấu được cảm xúc và suy nghĩ trên mặt, khó kiềm chế được cơn giận hay cảm xúc tiêu cực. Một khi đã có 1 điều bức bối trong lòng thì chắc chắn sẽ phát lộ ra ngoài không thì họ sẽ không chịu đựng được. Điều này khiến cho cuộc sống của họ rất nhiều thị phi và gặp nhiều người không coi trọng họ.
+Họ là người một khi đặt mục tiêu thì rất quyết tâm và sẽ cố làm cho bằng được, khá cứng đầu, họ sẽ ưu tiên cảm xúc và suy nghĩ của họ đầu tiên, họ chỉ dao động các vấn đề liên quan đến tình cảm, sự tin tưởng. Họ không quá xuất sắc, sự trưởng thành và tố chất của họ được phát triển qua việc trải nghiệm và sai nhiều lần. Họ hợp với các công việc kết nối mọi người, các hoạt động cần đi lại, trao đổi, giao tiếp, với mọi người hoặc ghép nối, kiểm tra, kiểm soát công việc của các bộ phận. Tư duy về logic của họ khá dập khuôn nên nếu làm và học về các ngành về con số, tính toán thì họ sẽ hợp với các ngành có nghiệp vụ, quy trình rõ ràng như kinh tế, tài chính, kho vận, quản lý dự án, chất lượng, giáo viên, hướng dẫn viên, kinh doanh các mặt hàng đến thực phẩm, mỹ phẩm, dược phẩm chăm sóc sức khoẻ....
+Họ có sức khoẻ khá yếu, cơ thể lạnh, gan yếu, hay có bệnh về da, tóc, dễ trúng gió, bệnh viêm mũi, nội tiết kém, bệnh dạ dày. Kén ăn, ăn uống kém nhưng khi stress hoặc nội tiết thay đổi thì ăn uống không kiểm soát. Hay nhức người, đau vai cổ, đau đầu, mắt kém, hay hoa mắt chóng mặt, người mệt, đau ốm liên tục, hay va vấp người có vết.
+Có người âm đi theo.
+Trọng lễ nghĩa, đôi lúc hơi nặng quy tắc, tôn ti, trật tự, luôn hướng về tổ tiên, cha mẹ.
+Thấy nguy, thấy khó không giúp cảm thấy bứt rứt nên đâm ra mua dây buộc mình, mà họ còn không biết ơn mà lại thấy mình phiền toái, việc của bản thân thì không hoàn thành.
+Dễ bị rối loạn lo âu, ruột kích thích khi đến những dịp quan trọng, bị giới hạn về thời gian không gian.
+Đôi lúc hơi bất chấp trong việc kiếm tiền.
+Tuổi nhỏ:
+- Sức khoẻ yếu, gia cảnh không thật khá giả, không thuận với anh em họ hàng, hay gặp thị phi, cha mẹ bôn ba vất vả, có nhiều mâu thuẫn.
+- Bản thân không hợp gia đình, ở cạnh cha mẹ hay đau yếu, đã ốm thì thường ốm nặng, bệnh nặng suýt chết hụt không ít lần. Số sau phải xa gia đình mới phát triển được.
+- Mẹ cũng hay đau yếu, nhức người, cảm xúc không ổn định.
+- Học tập ở mức bình thường, dù có tố chất nhưng ít được công nhận và cũng không có nhiều bạn bè, bạn bè cũng dần xa cách.
+10-22 tuổi: Gia đạo có sự chia cắt, ly biệt, cha mẹ cod người phải làm ăn xa, ở xa nhà hoặc nếu không trong nhà có ng bệnh nặng, cha mẹ không đồng thuận. Sớm ngày phải tự lập, số vất vả, không thuận lợi, nơi ở không ổn định, hay gặp hạn đi đường, có bệnh về da, nội tiết kém, đau đầu, đau cổ vai gáy và viêm mũi. Dễ bị lừa tiền, mất tiền, hay có tai bay vạ gió, thị phi tìm tới.
+23-30 tuổi: dần phát triển được công việc. Dù tự lập sớm nhưng cũng khá lận đận, khó gắn bó được ở đâu lâu. Có tiền cũng phải lo cho gia đình. Số mệnh phải gánh vác gia đình nhiều. Hay gặp cảnh bị chèn ép, bị nợ tiền. Hay có nạn đi đường, tình cảm cũng luỵ tình nên hay khổ vì chuyện tình cảm. Nếu là nữ thì đường con cái khá vất vả, khó nuôi con, dễ 2 lần đò, có bầu cũng phải hết sức thận trọng vì có thai cũng khó giữ do sức khoẻ kém, hay nghĩ ngợi, stress lâu ngày. Lấy chồng cũng phải gánh vác nhiều, ít được nhờ chồng, vợ chồng khó đồng cảm với nhau.
+Số này nên hướng đến việc ra nước ngoài, hoặc đi lại ra nước ngoài nhiều, việc dạy học, trao giá trị cho nhiều người mới cải thiện dần được số mệnh, tài vận cũng dần đi lên.
+31-41: Có biến động về gia đình, tình cảm, hôn nhân. Có thể phải thay đổi nơi ở, trong công việc đề phòng có tiểu nhân quấy phá, có hạn về nợ nần, vướng víu giấy tờ, pháp lý nhưng khi khó khăn đều có quý nhân chỉ dẫn, giúp đỡ. Thời gian này đề phòng các bệnh về u, nang, các bệnh về nội tiết, thận.
+Ngoài 42-49: Có thị phi về tình cảm, cuộc sống có nhiều lo lắng xáo trộn về cả tiền bạc, tình cảm gia đình, tình cảm với con cái, đề phòng tin người mà mang nợ hoặc mất tiền. Có tranh chấp về đất đai, pháp lý. Sức khoẻ đi xuống, bệnh tật đeo bám.
+Ngoài 50: Bệnh tật, cô độc, phòng bệnh về tim mạch, huyết áp hoặc u.
+Nếu là nốt ruồi đỏ thì các ngoài 30 tuổi sẽ may mắn hơn, ngoài 49 tuổi sức khoẻ và tài vận có nhiều điểm sáng, có quý nhân phù trợ.
+Nốt ruồi càng đi xuống gần miệng hoặc cằm (vẫn xung quanh đường pháp lệnh phải) thì sẽ càng xung khắc cha mẹ, cha mẹ thường có bệnh nặng hoặc mất sớm, đường học tập bị cản trở, dễ dở dang hoặc phải mất nhiều thời gian hơn bình thường mới hoàn thành được. Dễ phá tán tài sản, bị lừa đảo.
+Nốt ruồi trên đường pháp lệnh thì nên theo nghề nghiệp gia đình, dòng họ có sẵn hoặc các công việc trong các cơ quan nhà nước, quân đội.
+Đặt lịch tư vấn vui lòng ib trực tiếp, không nháy máy, gọi điện làm phiền.
+Ad viết thông qua thông linh, đừng ai vào đây hỏi trích từ sách nào, cop ở đâu, tìm muôn đời không có, với tất cả các trường hợp bảo có nốt ruồi mà nhìn được lắm thế thì tốt nhất nên tự ngẫm trước trước khi phát ngôn, không đem lại được điều gì tốt đẹp cho người khác thì tốt nhất nên im lặng.
+
+## Hình ảnh
+
+https://scontent.fsgn2-10.fna.fbcdn.net/v/t39.30808-6/482353998_654682233832243_220442209986887021_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=109&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeFSY77lxExKembc0b7EaiHuce7Uj_qbEKxx7tSP-psQrHC6XucykmR82CP57CTThcTJfseCZsK8gxT6Z4Saw29Z&_nc_ohc=PTD9F1OzvoIQ7kNvwGH2-O4&_nc_oc=Adp67SNXzJf7pFU0jPml20PZ4QtP4qW_I29dAAL-ymEXoDhEQbmp3K0_y4gGOjLL7lE&_nc_zt=23&_nc_ht=scontent.fsgn2-10.fna&_nc_gid=jHs3pu5_vzTHeXh1yRpVSw&_nc_ss=7f2a8&oh=00_Af1d4UEhF0r0NKEp1Isx_BWlGSN-6ntqKmzCJi4nkVqw3Q&oe=69F3A81C

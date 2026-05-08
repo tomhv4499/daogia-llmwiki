@@ -1,0 +1,13 @@
+---
+date: 2014-08-19
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid0FpUZZS8chhYASj57SgUVGBin7LZc4Fj7PH5LGBTR2oGKaKSKegD29qYqZ3Xm7ss5l
+---
+
+Bốn ảnh dưới là bốn người khác nhau báo với mình về các giấc mơ hay xem linh cảm thấy chuyện bắt lính, dụ dỗ ra hầu đồng. Còn một số người khác nữa thấy gần đây bị hành nhiều, mơ vv. Đây là đợt mà mọi người nên cẩn thận, giống như thời thúc đẩy chuyện bắt lính. Nên đọc kinh và tránh đến mấy nơi đền miếu đồng cốt. Không phải tự nhiên thông tin nhiều chiều nhiều người cùng thấy như vậy, đến những nơi vấn đề có thể đọc chương 21 đạo đức kinh liên tục để thêm sự bảo vệ.
+
+## Hình ảnh
+
+https://scontent.fsgn2-3.fna.fbcdn.net/v/t1.6435-9/45636074_531394380621246_2286940463007006720_n.jpg?stp=dst-jpg_p280x280_tt6&_nc_cat=107&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeEEtW6ue8KUuXTym3r1i4JiUtRhyVVBmvBS1GHJVUGa8Cw35vjmZbVJrKH49mMDvqdyRj27vBaXPwC_Q8dWWuXL&_nc_ohc=FosVPPeCYmoQ7kNvwHmQXS5&_nc_oc=AdqXdrNyjVLhseo5dI0fFRZs-B-eBYMdJBiglLVS4qdliEvhuSTI0qo9Hdd3-OX9ock&_nc_zt=23&_nc_ht=scontent.fsgn2-3.fna&_nc_gid=64aDdUTH66IIgCb_8-QgyA&_nc_ss=7f2a8&oh=00_Af2eRosvDnTG0RjhY4_hJq04tWdqae8JFDRWKfaDOcv4lQ&oe=6A15AA5F
+https://scontent.fsgn2-4.fna.fbcdn.net/v/t1.6435-9/45464373_531394417287909_2151056927646285824_n.jpg?stp=dst-jpg_s590x590_tt6&_nc_cat=101&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeG7xq3kUtnjRnxDiIU4VmubzHYJ-JxK6OzMdgn4nEro7Izf6EGiR18Ic4WVzj65v8YxWcDuLT6UPTow4s19Nlzv&_nc_ohc=ghGm2p8R3rIQ7kNvwFeDsUl&_nc_oc=AdrS_SXOwYl15XXW_W2iBXcDEGqKPpsoHk6GHW5Ec3xoyW7fYBuEzwhacEGRV5AODH4&_nc_zt=23&_nc_ht=scontent.fsgn2-4.fna&_nc_gid=64aDdUTH66IIgCb_8-QgyA&_nc_ss=7f2a8&oh=00_Af15eVMh4SGlfEcnjV48D4ZtKlZzIEhE1Vjhk3BwmNI6Zw&oe=6A15AD47
+https://scontent.fsgn2-5.fna.fbcdn.net/v/t1.6435-9/45555183_531394450621239_7943731619578249216_n.jpg?stp=dst-jpg_s590x590_tt6&_nc_cat=104&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeFk9rfekdHMkOkbBX5Mmi97JdInT55a15Ml0idPnlrXk2_HfX867dvEI00b07e3zbhs-Y4cHAlmjzKVyuiNU1L-&_nc_ohc=uXHTgsSoWvYQ7kNvwFJxR-1&_nc_oc=AdqRkrMo0mJroOP4JPWuQ3T-cV94WO7ZxRedE2zVlaV4ssNh75npjykzXAgFpWbJZmA&_nc_zt=23&_nc_ht=scontent.fsgn2-5.fna&_nc_gid=64aDdUTH66IIgCb_8-QgyA&_nc_ss=7f2a8&oh=00_Af2RPtZyfoIU10oAVlt3o5diczBNIwYvrHtv5VEQ0CydGg&oe=6A159A0A
+https://scontent.fsgn2-8.fna.fbcdn.net/v/t1.6435-9/45487158_531394483954569_5421608707471441920_n.jpg?stp=dst-jpg_s590x590_tt6&_nc_cat=102&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeE-iGoS79V0OinBro0PY-GGe763dkJQqph7vrd2QlCqmLD4PKA-E-Emlz30WyDvMoM0FoRYiHYdkLOdKhYIb6Hm&_nc_ohc=Ke8a3Uv_jDIQ7kNvwEVc93i&_nc_oc=AdrBozvTRGY6EFvJHjfx6A6S3kuQA5RdMBfpQV-DsQ69eHfGKKHnvN0A7-TeQAfu-sI&_nc_zt=23&_nc_ht=scontent.fsgn2-8.fna&_nc_gid=64aDdUTH66IIgCb_8-QgyA&_nc_ss=7f2a8&oh=00_Af1ztwkHa_xoWTXMYa3abc3kxGS-VvGfX9jHUSn5nTPWWA&oe=6A157E76

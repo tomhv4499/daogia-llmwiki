@@ -1,0 +1,10 @@
+---
+date: 2018-05-22
+url: https://www.facebook.com/vothuongnguyenthuy/posts/pfbid01TK49HFzAgPFCsEoNhEri8zkVCdwRmUo8X1cwKotKksQGvbSth6ahJHR23jYwnASl
+---
+
+Tim của hồ ly bảy màu, thân bảy màu, chu lưu lục hư
+Trong thời gian rồi bên mình thấy rằng những người theo hầu đồng lâu đều ở một số quan khiếu quan trọng đều xuất hiện một cái thân bảy màu, tất nhiên là của người khác. Ví dụ ở vùng trong bụng giữa tương ứng huyệt trung quản, vùng xương sống đối diện huyệt trung quản và một số vị trí chạy trên cột sống. Số người khônh theo hầu đồng mà dính dáng tâm linh bị thế này cũng rất nhiều, bản thân mình cũng từng có nhiều, giống như thành đỉnh lô cho người ta luyện thân vậy.
+Tương ứng thân này thì còn có chuyện nhân tâm bị thay thế thành tim lưu ly bảy màu, đây là tim của hồ ly. Nhân tâm này không phải tim máu thịt, mà là một trong ba tâm tương ứng hoàng đạo là thiên địa nhân tâm, có người sẽ bị thay thế hai đến ba cái tâm kia thành lưu ly hết.
+Cũng thời gian này Lão Quân cũng nói tới truyện của Phượng Ca, về cái công phu chu lưu lục hư. Truyện của phượng ca có thật có giả, lấy tính cách của một người gán vào một người khác cùng với sự ràng buộc nhân quả nhiều kiếp giữa bên ấy và đạo gia. Chu lưu lục hư có vẻ là công phu luyện thân cầu vồng, bản thân mình từng luyện rồi sau này mất công huỷ nó đi. Bên mình không có sự liên hệ gì với công phu này, và mục đích lớn nhất là đoạn duyên với các phân thân lương tiêu kiếp này. Trước đây khi chưa đến lúc và vẫn còn một số duyên cản nên phải đợi mới biết đến được chuyện này rõ ràng, cũng có lúc trong thân mình còn có một thần Lương Tiêu, may mắn là cắt nó ra được.
+Tiện đây viết thêm rằng chu lưu lục hư lấy cân bằng bát quái để tu luyện. Tuy nhiên tiên thiên bát quái của chu dịch là chưa đầy đủ, không phải tiên thiên bát quái của Liên Sơn Dịch cổ xưa. Tiên thiên bát quái gốc thì có hai quái tách ra chứ không phải là bát quái sắp theo bát giác như vẫn thấy. Cho nên cái 8 màu này không ổn định nếu đi theo chu lưu, rất dễ nhập ma và biến chứng, giống như là kim cương nhân tạo vậy.
