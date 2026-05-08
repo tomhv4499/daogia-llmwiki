@@ -359,10 +359,18 @@
 - [[nguon/trai-nghiem-thich-ca]] — Trải Nghiệm Thích Ca: nợ nghiệp kiếp trước (giết người); nhân quả lặp lại; dớp kéo theo Trương Lương, Lưu An, Nguyễn Trãi
 - [[nguon/su-nguy-hiem-covid]] — Sự Nguy Hiểm Covid-19: rút tiên thiên khí (chân diên 40%, chân nhất chi khí 5%); giảm tuổi thọ; phục hồi khó
 
-## Nguồn Đã Xử Lý (268-272/1233)
+## Nguồn Đã Xử Lý (280/1233)
 
 - [[nguon/chu-tam-an-duc-quan-am]] — Chú Tâm Ấn Quan Âm: 6 tiếng (Án/Ma/Ni/Bát/Di/Hồng) ở 5 phương + yết hầu; mỗi tiếng ứng một Phật; niệm lâu ngũ khí triều nguyên
 - [[nguon/thien-an]] — Thiền Ấn: chân truyền vs phổ truyền (khác ở đạo lý); hiểu đúng = kết nối trung + vô vàn cõi; hiểu sai = điên khùng
 - [[nguon/tre-tu-ky-tu-thien]] — Trẻ Tự Kỷ & Tu Thiền: cả hai mất kết nối sinh cơ với mẹ; mẹ dễ trầm cảm, bệnh tật; cách phòng tránh (tăng kết nối, hạn chế nhập tĩnh)
 - [[nguon/y-nghia-nhien-dang]] — Ý Nghĩa Nhiên Đăng: "ngọn đèn sự sống tự nhiên" = mệnh môn chân hỏa; lửa sự sống; thiên tâm là nguồn gốc
 - [[nguon/danh-sach-doc-kinh-boi-phuc]] — Danh Sách Đọc Kinh Bồi Phúc: dịch vụ cuối năm; đăng ký trước 6h được đọc 3 lần; 10 năm (cao), 1 năm (thấp), bình quân 4-5 năm
+- [[nguon/dich-vu-cua-khai-huyen-gan-day-luon-gia-tang]] — Dịch Vụ Gia Tăng: cập nhật phương pháp liên tục; tư vấn mặc quần áo, mua đồ tăng dầu sinh mệnh
+- [[nguon/hoc-tap-ngoai-ngu-da-thay-doi-van-chung-ta]] — Học Tập Ngoại Ngữ: mỗi ngôn ngữ = tần số năng lượng riêng; thay đổi tần số tim hóa giải tai ương
+- [[nguon/ngoc-hoang-va-kim-mau-ben-cao-dai-va-dao-mau]] — Phản Biện Cao Đài: Ngọc Hoàng/Kim Mẫu tà = con đường giả; hệ thống thiên đình giả
+- [[nguon/may-man-trong-chung-khoan]] — May Mắn Trong Chứng Khoán: một chỉ số thần kinh; trader tốt chỉ số cao; mất may mắn do hao sang người dạy
+- [[nguon/lam-sao-lay-lai-khoan-tien-bi-lua]] — Lấy Lại Tiền Bị Lừa: case study tư vấn âm dương + pháp luật; khách hàng lấy lại 300 triệu
+- [[nguon/feedback-em-lam-dich-vu-du-an-dioxin]] — Feedback Dự Án Dioxin: từ suy sụp → giàu có; mục đích page = tất cả khách hàng đều giàu
+- [[nguon/hu-khong-phap-than]] — Hư Không Pháp Thân: trạng thái tối cao; cảnh báo tu đạo giả (rừng sâu); siêu giàu có mạnh phần này
+- [[nguon/dich-vu-long-mach-anh-khach-hang]] — Dịch Vụ Long Mạch: khách hàng cảm ứng ảnh long mạch mạnh = lợi ích lớn

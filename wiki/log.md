@@ -5,6 +5,20 @@ Loại: `ingest` | `query` | `lint` | `update`
 
 ---
 
+## [2026-05-09] ingest | Batch 54 — 8 bài (2018-01-02 đến 2018-01-29)
+
+Bài đã xử lý:
+- Dịch Vụ Gia Tăng: phương pháp cập nhật liên tục; tư vấn mặc quần áo gia tăng dầu sinh mệnh, khí năng lượng
+- Học Tập Ngoại Ngữ: tần số năng lượng của mỗi ngôn ngữ; điều tiết tần số tim hóa giải tai ương
+- Phản Biện Cao Đài: Ngọc Hoàng/Kim Mẫu tà = hắc thiên; thiên đình giả; Đạo Mẫu nhiều "con" Ngọc Hoàng giả
+- May Mắn Trong Chứng Khoán: chỉ số thần kinh về may mắn; trader tốt chỉ số cao; mất do hao sang người dạy
+- Lấy Lại Tiền Bị Lừa: case study tư vấn âm dương + pháp luật; khách hàng lấy lại 300 triệu
+- Feedback Dự Án Dioxin: từ suy sụp → giàu có; mục đích page = tất cả khách hàng đều giàu
+- Hư Không Pháp Thân: trạng thái tối cao; cảnh báo tu đạo giả (rừng sâu); siêu giàu có mạnh phần này
+- Dịch Vụ Long Mạch: khách hàng cảm ứng ảnh long mạch mạnh = lợi ích lớn; "tổ hợp lợi ích"
+
+Trang cập nhật: index.md (272→280/1233), log.md
+
 ## [2026-05-08] ingest | Batch 48 — 5 bài
 
 Bài đã xử lý:
